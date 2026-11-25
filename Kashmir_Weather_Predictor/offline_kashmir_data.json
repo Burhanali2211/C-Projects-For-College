@@ -1,0 +1,101 @@
+{
+  "region": "Kashmir Valley, Jammu & Kashmir",
+  "developer": "Burhan Ali",
+  "locations": {
+    "Srinagar": {
+      "latitude": 34.0837,
+      "longitude": 74.7973,
+      "altitude_meters": 1585,
+      "winter_avg_temp": 1.5,
+      "summer_avg_temp": 24.5,
+      "annual_snowfall_cm": 35,
+      "terrain": "Valley Basin / Dal Lake Plain"
+    },
+    "Gulmarg": {
+      "latitude": 34.0484,
+      "longitude": 74.3805,
+      "altitude_meters": 2650,
+      "winter_avg_temp": -4.5,
+      "summer_avg_temp": 16.0,
+      "annual_snowfall_cm": 180,
+      "terrain": "High Altitude Meadow / Ski Slopes"
+    },
+    "Pahalgam": {
+      "latitude": 34.0160,
+      "longitude": 75.3150,
+      "altitude_meters": 2130,
+      "winter_avg_temp": -2.0,
+      "summer_avg_temp": 18.5,
+      "annual_snowfall_cm": 95,
+      "terrain": "Lidder River Valley / Alpine Foothills"
+    },
+    "Sonamarg": {
+      "latitude": 34.3100,
+      "longitude": 75.2900,
+      "altitude_meters": 2740,
+      "winter_avg_temp": -6.0,
+      "summer_avg_temp": 14.5,
+      "annual_snowfall_cm": 220,
+      "terrain": "Zojila Pass Gateway / Glacier Valley"
+    },
+    "Kupwara": {
+      "latitude": 34.5262,
+      "longitude": 74.2546,
+      "altitude_meters": 1600,
+      "winter_avg_temp": 0.5,
+      "summer_avg_temp": 23.0,
+      "annual_snowfall_cm": 60,
+      "terrain": "Northern Border Valley / Lolab Basin"
+    },
+    "Anantnag": {
+      "latitude": 33.7311,
+      "longitude": 75.1522,
+      "altitude_meters": 1600,
+      "winter_avg_temp": 1.0,
+      "summer_avg_temp": 23.5,
+      "annual_snowfall_cm": 50,
+      "terrain": "Southern Agricultural & Apple Belt"
+    },
+    "Baramulla": {
+      "latitude": 34.2000,
+      "longitude": 74.3500,
+      "altitude_meters": 1590,
+      "winter_avg_temp": 2.0,
+      "summer_avg_temp": 24.0,
+      "annual_snowfall_cm": 40,
+      "terrain": "Jhelum Gorge Entrance"
+    }
+  },
+  "kashmir_traditional_seasons": {
+    "Chillai_Kalan": {
+      "period": "Dec 21 - Jan 31 (40 Days)",
+      "character": "Harsh, severe cold, frequent heavy snowfall, frozen water bodies",
+      "avg_min_temp": -5.0
+    },
+    "Chillai_Khurd": {
+      "period": "Feb 01 - Feb 19 (20 Days)",
+      "character": "Moderate cold, intermittent rains and wet snow",
+      "avg_min_temp": -1.5
+    },
+    "Chillai_Bachha": {
+      "period": "Feb 20 - Mar 02 (10 Days)",
+      "character": "Mild cold, end of winter, onset of spring rains",
+      "avg_min_temp": 2.0
+    },
+    "Sont_Spring": {
+      "period": "Mar - Apr",
+      "character": "Pleasant blooming season, moderate showers",
+      "avg_min_temp": 8.0
+    },
+    "Retkol_Summer": {
+      "period": "May - Aug",
+      "character": "Warm, sunny, occasional thundershowers",
+      "avg_min_temp": 16.0
+    },
+    "Harud_Autumn": {
+      "period": "Sep - Nov",
+      "character": "Golden foliage, crisp dry air, golden chinar leaves",
+      "avg_min_temp": 5.0
+    }
+  }
+}

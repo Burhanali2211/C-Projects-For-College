@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Carbon Footprint Calculator | ClimateWatch</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.2/css/all.min.css">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <nav class="navbar navbar-expand-lg navbar-climate sticky-top">
+    <div class="container">
+      <a class="brand-badge" href="index.html">
+        <div class="brand-icon"><i class="fa-solid fa-earth-asia"></i></div>
+        <div>
+          <div class="brand-title">ClimateWatch</div>
+          <div class="brand-subtitle">Kashmir & India Guide</div>
+        </div>
+      </a>
+      <button class="navbar-toggler border-0 shadow-none" type="button" data-bs-toggle="collapse" data-bs-target="#navbarMain">
+        <i class="fa-solid fa-bars text-dark fs-4"></i>
+      </button>
+      <div class="collapse navbar-collapse" id="navbarMain">
+        <ul class="navbar-nav ms-auto mb-2 mb-lg-0 align-items-lg-center">
+          <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
+          <li class="nav-item"><a class="nav-link" href="monitoring.html">Monitoring</a></li>
+          <li class="nav-item"><a class="nav-link" href="predictor.html">Weather Predictor</a></li>
+          <li class="nav-item"><a class="nav-link" href="districts-soil.html">Districts &amp; Soil</a></li>
+          <li class="nav-item"><a class="nav-link" href="kashmir-impacts.html">Kashmir</a></li>
+          <li class="nav-item"><a class="nav-link" href="india-impacts.html">India</a></li>
+          <li class="nav-item"><a class="nav-link active" href="calculator.html">Calculator</a></li>
+          <li class="nav-item"><a class="nav-link" href="solutions.html">Awareness</a></li>
+          <li class="nav-item"><a class="nav-link" href="about.html">About</a></li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <header class="nf-hero nf-hero-sm">
+    <img src="images/crop-apple.jpg" alt="Kashmir apple trees" class="nf-hero-bg">
+    <div class="nf-hero-scrim"></div>
+    <div class="nf-hero-content">
+      <div class="container">
+        <h1 class="mb-2">Simple Carbon Footprint Calculator</h1>
+        <p class="lead mb-0">
+          Enter your home's monthly electricity, daily travel, and cooking gas use to see how much warming gas (CO2) it makes and how many trees balance it.
+        </p>
+      </div>
+    </div>
+  </header>
+
+  <main class="container mb-5">
+    <div class="clean-card p-4 bg-white">
+      <h4 class="fw-bold mb-3">Enter Your Monthly Habits</h4>
+      <form id="carbon-calc-form">
+        <div class="row g-4">
+          <div class="col-md-6">
+            <label for="calc-electricity" class="form-label">Monthly Electricity Used (Units / kWh):</label>
+            <input type="number" id="calc-electricity" class="form-control" min="0" value="150" required>
+            <small class="text-muted">A normal Kashmiri home uses about 100 to 250 units per month.</small>
+          </div>
+
+          <div class="col-md-6">
+            <label for="calc-travel" class="form-label">Daily Bike / Car Travel (km per day):</label>
+            <input type="number" id="calc-travel" class="form-control" min="0" value="10" required>
+            <small class="text-muted">Put 0 if you walk or cycle.</small>
+          </div>
+
+          <div class="col-md-6">
+            <label for="calc-lpg" class="form-label">Cooking Gas Cylinders Used Per Month:</label>
+            <input type="number" id="calc-lpg" class="form-control" step="0.5" min="0" value="1" required>
+          </div>
+
+          <div class="col-md-6">
+            <label for="calc-plastic" class="form-label">Single-Use Plastic Bags & Bottles:</label>
+            <select id="calc-plastic" class="form-select">
+              <option value="10">Very little (I carry cloth bags)</option>
+              <option value="25" selected>Normal (Sometimes use plastic bags)</option>
+              <option value="50">High (Use plastic bags and bottles daily)</option>
+            </select>
+          </div>
+
+          <div class="col-12 text-center pt-2">
+            <button type="submit" class="btn btn-climate-primary px-5 py-3">Calculate My Footprint</button>
+          </div>
+        </div>
+      </form>
+    </div>
+
+    <div id="carbon-result-box" class="d-none"></div>
+  </main>
+
+  <footer class="footer-climate">
+    <div class="container text-center">
+      <p class="small text-white-50 mb-0">ClimateWatch &mdash; Kashmir & India Climate Change Project</p>
+    </div>
+  </footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="js/data.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>

@@ -1,0 +1,189 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Land & Soil Matcher | KashAgri</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.2/css/all.min.css">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <nav class="navbar navbar-expand-lg navbar-kashagri sticky-top">
+    <div class="container">
+      <a class="navbar-brand navbar-brand-badge" href="index.html">
+        <div class="brand-icon"><i class="fa-solid fa-seedling"></i></div>
+        <div>
+          <div class="brand-title">KashAgri</div>
+          <div class="brand-subtitle">Kashmir Farming Guide</div>
+        </div>
+      </a>
+      <button class="navbar-toggler border-0 shadow-none" type="button" data-bs-toggle="collapse" data-bs-target="#navbarMain">
+        <i class="fa-solid fa-bars text-dark fs-4"></i>
+      </button>
+      <div class="collapse navbar-collapse" id="navbarMain">
+        <ul class="navbar-nav ms-auto mb-2 mb-lg-0 align-items-lg-center">
+          <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
+          <li class="nav-item"><a class="nav-link active" href="soil-matcher.html">Land Matcher</a></li>
+          <li class="nav-item"><a class="nav-link" href="climate-seasons.html">Seasons</a></li>
+          <li class="nav-item"><a class="nav-link" href="crop-directory.html">Crops</a></li>
+          <li class="nav-item"><a class="nav-link" href="crop-doctor.html">Diseases & Sprays</a></li>
+          <li class="nav-item"><a class="nav-link" href="calculator.html">Calculator</a></li>
+          <li class="nav-item"><a class="nav-link" href="helpline.html">Help Centers</a></li>
+          <li class="nav-item"><a class="nav-link" href="about.html">About</a></li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <header class="page-hero-banner">
+    <div class="container">
+      <div class="row align-items-center g-4">
+        <div class="col-lg-8">
+          <h1 class="mb-2">Which Crop Fits Your Land?</h1>
+          <p class="lead mb-0">
+            Pick your soil type below. We will tell you in simple words which crops grow well on your land and which crops will rot or fail.
+          </p>
+        </div>
+        <div class="col-lg-4 d-none d-lg-block">
+          <div class="rounded-4 overflow-hidden shadow-sm border bg-white">
+            <img src="images/soil-kashmir.jpg" alt="Kashmir farm soil" class="w-100" style="height: 160px; object-fit: cover;">
+          </div>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <main class="container mb-5">
+    <div class="card border-0 shadow-sm rounded-4 overflow-hidden mb-4 bg-white">
+      <div class="card-header bg-white p-4 border-bottom">
+        <h4 class="fw-bold text-success mb-0">Select Your Land Details</h4>
+      </div>
+
+      <div class="card-body p-4">
+        <form id="soil-matcher-form">
+          <div class="row g-4">
+            <div class="col-md-6">
+              <label for="land-type-select" class="form-label">1. What kind of land do you have?</label>
+              <select id="land-type-select" class="form-select" required>
+                <option value="karewa" selected>Wudar / Karewa (High flat dry land — Pampore, Budgam)</option>
+                <option value="gurti">Gurti (Low wet clay land — Anantnag, Kulgam)</option>
+                <option value="bahil">Bahil (Rich soft loam — Sopore, Pulwama)</option>
+                <option value="sekot">Sekot (Light sandy soil near streams)</option>
+                <option value="surzamin">Surzamin / Nambal (Wet lake or marsh land)</option>
+                <option value="dandoor">Dandoor / Kandi (Stony hill slope land)</option>
+              </select>
+              <div id="land-type-hint"></div>
+            </div>
+
+            <div class="col-md-6">
+              <label for="district-select" class="form-label">2. Your District</label>
+              <select id="district-select" class="form-select">
+                <option value="Pulwama">Pulwama</option>
+                <option value="Shopian">Shopian</option>
+                <option value="Baramulla">Baramulla</option>
+                <option value="Anantnag">Anantnag</option>
+                <option value="Budgam">Budgam</option>
+                <option value="Srinagar">Srinagar</option>
+                <option value="Ganderbal">Ganderbal</option>
+                <option value="Kulgam">Kulgam</option>
+                <option value="Kupwara">Kupwara</option>
+                <option value="Bandipora">Bandipora</option>
+              </select>
+              <small class="text-muted mt-2 d-block">Pick your district and click the button below.</small>
+            </div>
+
+            <div class="col-12 text-center pt-2">
+              <button type="submit" class="btn btn-agro-primary px-5 py-3">
+                Check What Grows Best
+              </button>
+            </div>
+          </div>
+        </form>
+      </div>
+    </div>
+
+    <div id="matcher-results" class="d-none"></div>
+
+    <div class="card border-0 shadow-sm mt-5 rounded-4 bg-white overflow-hidden">
+      <div class="card-header bg-white p-4 border-bottom">
+        <h4 class="fw-bold mb-1">Quick Guide to Kashmir Soils</h4>
+        <p class="text-muted small mb-0">Easy summary of the 6 main soils in Kashmir.</p>
+      </div>
+      <div class="card-body p-0">
+        <div class="table-responsive">
+          <table class="table table-hover mb-0 custom-table">
+            <thead>
+              <tr>
+                <th>Local Name</th>
+                <th>What It Looks Like</th>
+                <th>Water Behaviour</th>
+                <th>Best Crops</th>
+                <th>Do Not Plant</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td class="fw-bold text-success">Wudar / Karewa</td>
+                <td>High flat dry land</td>
+                <td>Drains fast</td>
+                <td>Saffron, Almond, Apple</td>
+                <td class="text-danger">Rice (Shali)</td>
+              </tr>
+              <tr>
+                <td class="fw-bold text-success">Gurti</td>
+                <td>Low heavy clay</td>
+                <td>Holds standing water</td>
+                <td>Rice (Shali), Mustard</td>
+                <td class="text-danger">Saffron, Almond</td>
+              </tr>
+              <tr>
+                <td class="fw-bold text-success">Bahil</td>
+                <td>Rich soft loam</td>
+                <td>Balanced moisture</td>
+                <td>Apple, Cherry, Vegetables</td>
+                <td class="text-muted">Lake plants only</td>
+              </tr>
+              <tr>
+                <td class="fw-bold text-success">Sekot</td>
+                <td>Light sandy soil</td>
+                <td>Dries fast</td>
+                <td>Cherry, Walnut</td>
+                <td class="text-danger">Rice, Saffron</td>
+              </tr>
+              <tr>
+                <td class="fw-bold text-success">Surzamin / Nambal</td>
+                <td>Wet lake soil</td>
+                <td>Always damp</td>
+                <td>Haakh, Nadru</td>
+                <td class="text-danger">All Fruit Trees</td>
+              </tr>
+              <tr>
+                <td class="fw-bold text-success">Dandoor</td>
+                <td>Stony hill slope</td>
+                <td>Water runs downhill</td>
+                <td>Walnut, Almond</td>
+                <td class="text-danger">Rice</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </div>
+  </main>
+
+  <footer class="footer-kashagri">
+    <div class="container text-center">
+      <p class="small text-white-50 mb-0">KashAgri &mdash; 3rd Semester Capstone Project</p>
+    </div>
+  </footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="js/data.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>

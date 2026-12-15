@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Kashmir Tree-Planting Impact Model</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="mast">
+  <div class="wrap">
+    <div>
+      <div class="eyebrow">Climate &amp; carbon scenario model</div>
+      <h1>What happens to Kashmir's climate if we plant trees?</h1>
+    </div>
+    <div class="dataline" id="dataBadge">Loading…</div>
+  </div>
+</header>
+
+<div class="wrap layout">
+  <aside id="controls">
+    <section>
+      <h2><span>1</span> Location</h2>
+      <select id="station" aria-label="Station"></select>
+      <div class="mapbox"><svg id="map" viewBox="0 0 600 340" role="img" aria-label="Map of Kashmir stations"></svg></div>
+      <p class="hint">Select a station or click anywhere on the map. A clicked point downloads its own climate record.</p>
+      <dl class="facts" id="siteInfo"></dl>
+    </section>
+
+    <section>
+      <h2><span>2</span> Planting</h2>
+      <label class="fld"><span>Species</span><select id="species"></select></label>
+      <p class="hint" id="speciesInfo"></p>
+
+      <div class="ctl"><label for="n_trees">Number of trees</label><input type="text" inputmode="numeric" id="n_trees"></div>
+      <input type="range" id="trees" min="0" max="100" step="0.5" value="60">
+      <div class="ticks"><span>10</span><span>100</span><span>1k</span><span>10k</span><span>100k</span><span>1M</span></div>
+
+      <div class="ctl"><label for="n_area">Planting area <em>hectares</em></label><input type="text" inputmode="numeric" id="n_area"></div>
+      <input type="range" id="area" min="0" max="100" step="0.5" value="42">
+      <div class="ticks"><span>1</span><span>10</span><span>100</span><span>1k</span><span>10k</span></div>
+
+      <div class="ctl"><label for="n_years">Simulation length <em>years</em></label><input type="text" inputmode="numeric" id="n_years"></div>
+      <input type="range" id="years" min="1" max="60" value="25">
+      <div class="ticks"><span>1</span><span>15</span><span>30</span><span>45</span><span>60</span></div>
+
+      <div class="ctl"><label for="n_survival">Survival after planting <em>%</em></label><input type="text" inputmode="numeric" id="n_survival"></div>
+      <input type="range" id="survival" min="40" max="100" value="85">
+      <div class="ticks"><span>40</span><span>55</span><span>70</span><span>85</span><span>100</span></div>
+
+      <div class="actions">
+        <button id="saveBtn">Save for comparison</button>
+        <button id="csvBtn">Download CSV</button>
+        <button id="repBtn">Open report</button>
+      </div>
+    </section>
+  </aside>
+
+  <main>
+    <p class="lede" id="lede"></p>
+    <div id="warn"></div>
+
+    <section class="figures" id="kpis"></section>
+    <div class="minor" id="minor"></div>
+
+    <nav class="tabs" role="tablist">
+      <button data-tab="timeline" class="on">Temperature over time</button>
+      <button data-tab="monthly">Month by month</button>
+      <button data-tab="carbon">Carbon &amp; canopy</button>
+      <button data-tab="site">Site climate record</button>
+      <button data-tab="kashmir">All stations</button>
+      <button data-tab="compare">Compare</button>
+      <button data-tab="method">Method &amp; sources</button>
+    </nav>
+    <div id="tabbody"></div>
+  </main>
+</div>
+<div class="tip" id="tip"></div>
+<footer><div class="wrap">Data: ECMWF ERA5 and CMIP6 via Open-Meteo; NASA POWER. Tree coefficients from published literature (see Method &amp; sources). Scenario results are estimates, not forecasts.</div></footer>
+<script src="app.js"></script>
+</body>
+</html>

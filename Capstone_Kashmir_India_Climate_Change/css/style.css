@@ -1,0 +1,479 @@
+/* ==========================================================================
+   ClimateWatch - Light-Mode Editorial / Netflix-Inspired Layout System
+   Font: Plus Jakarta Sans (Google Sans style)
+   100% Light Mode • Full-Width Blended Photography • Huge Display Typography
+   ========================================================================== */
+
+:root {
+  --primary-ink: #0f172a;
+  --accent-teal: #0d6e6e;
+  --accent-teal-hover: #095252;
+  --soft-sky: #eef6f7;
+  --soft-border: #cde2e4;
+  --danger-red: #dc2626;
+  --text-main: #111827;
+  --text-muted: #4b5563;
+  --border-light: #e5e7eb;
+  --page-bg: #f8fafc;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+  background-color: var(--page-bg);
+  color: var(--text-main);
+  line-height: 1.65;
+  margin: 0;
+  padding: 0;
+  -webkit-font-smoothing: antialiased;
+}
+
+h1, h2, h3, h4, h5, h6 {
+  font-weight: 800;
+  letter-spacing: -0.03em;
+  color: var(--primary-ink);
+}
+
+/* -------------------------------------------------------------------------- */
+/* Clean Sticky Light Navbar                                                  */
+/* -------------------------------------------------------------------------- */
+.navbar-climate {
+  background-color: rgba(255, 255, 255, 0.96) !important;
+  backdrop-filter: blur(10px);
+  border-bottom: 1px solid var(--border-light);
+  padding: 12px 0;
+}
+
+.brand-badge {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  text-decoration: none;
+}
+
+.brand-icon {
+  width: 38px;
+  height: 38px;
+  background: var(--accent-teal);
+  border-radius: 10px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: #ffffff;
+  font-size: 1.1rem;
+}
+
+.brand-title {
+  color: var(--primary-ink);
+  font-weight: 800;
+  font-size: 1.2rem;
+  line-height: 1.1;
+}
+
+.brand-subtitle {
+  color: var(--text-muted);
+  font-size: 0.72rem;
+  font-weight: 600;
+}
+
+.navbar-climate .nav-link {
+  color: #374151 !important;
+  font-weight: 600;
+  font-size: 0.9rem;
+  padding: 8px 13px !important;
+  border-radius: 8px;
+  transition: background-color 0.15s ease, color 0.15s ease;
+  white-space: nowrap;
+}
+
+.navbar-climate .nav-link:hover,
+.navbar-climate .nav-link.active {
+  color: var(--accent-teal) !important;
+  background-color: var(--soft-sky);
+}
+
+/* -------------------------------------------------------------------------- */
+/* Netflix-Style Full-Width Blended Hero (Light Mode Only)                    */
+/* -------------------------------------------------------------------------- */
+.nf-hero {
+  position: relative;
+  width: 100%;
+  min-height: 440px;
+  display: flex;
+  align-items: center;
+  overflow: hidden;
+  background-color: #ffffff;
+  margin-bottom: 36px;
+}
+
+.nf-hero-sm {
+  min-height: 320px;
+}
+
+.nf-hero-bg {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center;
+  z-index: 0;
+}
+
+/* Smooth Light-Mode Cinematic Blend (Left text readable + Bottom fade into page) */
+.nf-hero-scrim {
+  position: absolute;
+  inset: 0;
+  z-index: 1;
+  background:
+    linear-gradient(180deg, rgba(248, 250, 252, 0.1) 55%, var(--page-bg) 100%),
+    linear-gradient(90deg, rgba(255, 255, 255, 0.97) 0%, rgba(255, 255, 255, 0.90) 46%, rgba(255, 255, 255, 0.35) 100%);
+}
+
+.nf-hero-content {
+  position: relative;
+  z-index: 2;
+  padding: 56px 0 64px 0;
+  width: 100%;
+}
+
+.nf-hero h1 {
+  font-size: clamp(2.3rem, 5.2vw, 4.1rem);
+  font-weight: 800;
+  line-height: 1.06;
+  letter-spacing: -0.035em;
+  color: var(--primary-ink);
+  max-width: 780px;
+}
+
+.nf-hero p.lead {
+  font-size: clamp(1rem, 1.4vw, 1.2rem);
+  color: #374151;
+  max-width: 600px;
+  font-weight: 500;
+}
+
+/* -------------------------------------------------------------------------- */
+/* Netflix-Style Horizontal Scroll / Poster Cards                             */
+/* -------------------------------------------------------------------------- */
+.nf-row-scroll {
+  display: flex;
+  gap: 18px;
+  overflow-x: auto;
+  padding-bottom: 14px;
+  scroll-snap-type: x mandatory;
+}
+
+.nf-row-scroll::-webkit-scrollbar {
+  height: 7px;
+}
+
+.nf-row-scroll::-webkit-scrollbar-thumb {
+  background: #cbd5e1;
+  border-radius: 999px;
+}
+
+.nf-poster-card {
+  flex: 0 0 270px;
+  scroll-snap-align: start;
+  background: #ffffff;
+  border: 1px solid var(--border-light);
+  border-radius: 16px;
+  overflow: hidden;
+  text-decoration: none;
+  color: inherit;
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.nf-poster-card:hover {
+  transform: scale(1.03);
+  box-shadow: 0 16px 32px rgba(15, 23, 42, 0.08);
+  color: inherit;
+}
+
+.nf-poster-img-wrap {
+  position: relative;
+  height: 170px;
+  overflow: hidden;
+}
+
+.nf-poster-img-wrap img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.nf-poster-fade {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(180deg, rgba(255,255,255,0) 55%, rgba(255,255,255,1) 100%);
+}
+
+/* Buttons */
+.btn-climate-primary {
+  background-color: var(--accent-teal);
+  color: #ffffff;
+  font-weight: 700;
+  border: 1px solid var(--accent-teal);
+  padding: 13px 28px;
+  border-radius: 10px;
+  transition: all 0.15s ease;
+}
+
+.btn-climate-primary:hover {
+  background-color: var(--accent-teal-hover);
+  color: #ffffff;
+  border-color: var(--accent-teal-hover);
+}
+
+.btn-climate-secondary {
+  background-color: #ffffff;
+  color: var(--primary-ink);
+  font-weight: 700;
+  border: 1.5px solid #cbd5e1;
+  padding: 13px 28px;
+  border-radius: 10px;
+  transition: all 0.15s ease;
+}
+
+.btn-climate-secondary:hover {
+  background-color: var(--soft-sky);
+  border-color: var(--accent-teal);
+  color: var(--accent-teal);
+}
+
+/* Uniform Clean Light Cards */
+.clean-card {
+  background: #ffffff;
+  border: 1px solid var(--border-light);
+  border-radius: 16px;
+  transition: transform 0.18s ease, box-shadow 0.18s ease, border-color 0.18s ease;
+}
+
+.clean-card:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 12px 28px rgba(15, 23, 42, 0.06);
+  border-color: var(--soft-border);
+}
+
+.icon-box {
+  width: 44px;
+  height: 44px;
+  border-radius: 10px;
+  background: var(--soft-sky);
+  color: var(--accent-teal);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 1.2rem;
+  margin-bottom: 14px;
+}
+
+.stat-tile {
+  background: #ffffff;
+  border: 1px solid var(--border-light);
+  border-radius: 16px;
+  padding: 22px;
+  height: 100%;
+}
+
+.impact-photo {
+  width: 100%;
+  height: 175px;
+  object-fit: cover;
+  border-bottom: 1px solid var(--border-light);
+}
+
+.weather-svg-box {
+  width: 88px;
+  height: 88px;
+  border-radius: 18px;
+  background: var(--soft-sky);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+}
+
+.forecast-day-card {
+  background: #f8fafc;
+  border: 1px solid var(--border-light);
+  border-radius: 12px;
+  padding: 12px 8px;
+  text-align: center;
+  height: 100%;
+  transition: border-color 0.15s ease, background-color 0.15s ease;
+}
+
+.forecast-day-card:hover {
+  border-color: var(--accent-teal);
+  background: #ffffff;
+}
+
+/* 1-Click Predictor Pills */
+.chip-group {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.choice-pill {
+  border: 1.5px solid #d1d5db;
+  background: #ffffff;
+  color: var(--text-main);
+  font-weight: 600;
+  font-size: 0.85rem;
+  padding: 8px 14px;
+  border-radius: 999px;
+  cursor: pointer;
+  transition: all 0.15s ease;
+}
+
+.choice-pill:hover {
+  border-color: var(--accent-teal);
+  background: var(--soft-sky);
+}
+
+.choice-pill.active {
+  background: var(--accent-teal);
+  color: #ffffff;
+  border-color: var(--accent-teal);
+}
+
+/* Dynamic Weather Sky Header Tints (Light Mode) */
+.sky-banner-sun { background: linear-gradient(135deg, #fffbeb 0%, #fef3c7 100%); border-bottom: 1px solid #fde68a; }
+.sky-banner-snow { background: linear-gradient(135deg, #f0f9ff 0%, #e0f2fe 100%); border-bottom: 1px solid #bae6fd; }
+.sky-banner-rain { background: linear-gradient(135deg, #f1f5f9 0%, #e2e8f0 100%); border-bottom: 1px solid #cbd5e1; }
+.sky-banner-cloud { background: linear-gradient(135deg, #f8fafc 0%, #f1f5f9 100%); border-bottom: 1px solid #e2e8f0; }
+.sky-banner-partly_cloudy { background: linear-gradient(135deg, #f0fdf4 0%, #e0f2fe 100%); border-bottom: 1px solid #bae6fd; }
+
+.hourly-slot {
+  background: #ffffff;
+  border: 1px solid var(--border-light);
+  border-radius: 12px;
+  padding: 12px 10px;
+  text-align: center;
+}
+
+/* Monitoring Module */
+#kashmir-flood-map {
+  width: 100%;
+  height: 380px;
+  border-radius: 12px;
+  border: 1px solid var(--border-light);
+  z-index: 1;
+}
+
+.data-badge-live { background: #dcfce7; color: #166534; border: 1px solid #bbf7d0; font-size: 0.75rem; font-weight: 700; padding: 3px 10px; border-radius: 999px; }
+.data-badge-hist { background: #e0f2fe; color: #075985; border: 1px solid #bae6fd; font-size: 0.75rem; font-weight: 700; padding: 3px 10px; border-radius: 999px; }
+.data-badge-sim  { background: #fef3c7; color: #92400e; border: 1px solid #fde68a; font-size: 0.75rem; font-weight: 700; padding: 3px 10px; border-radius: 999px; }
+
+.monitor-tabs .nav-link {
+  color: var(--text-muted);
+  font-weight: 600;
+  border-radius: 10px;
+  padding: 10px 16px;
+}
+
+.monitor-tabs .nav-link.active {
+  background-color: var(--accent-teal);
+  color: #ffffff;
+}
+
+.glacier-compare-box {
+  position: relative;
+  border-radius: 12px;
+  overflow: hidden;
+  border: 1px solid var(--border-light);
+  background: #0f293a;
+}
+
+.threshold-pill {
+  display: inline-flex;
+  align-items: center;
+  padding: 4px 10px;
+  border-radius: 8px;
+  font-size: 0.8rem;
+  font-weight: 600;
+}
+.threshold-normal { background: #dcfce7; color: #166534; }
+
+/* Tables & Forms */
+.custom-table {
+  background: #ffffff;
+  margin-bottom: 0;
+}
+
+.custom-table th {
+  background-color: #f3f4f6;
+  color: var(--text-main);
+  font-weight: 700;
+  font-size: 0.85rem;
+  padding: 13px 16px;
+  border-bottom: 2px solid var(--border-light);
+}
+
+.custom-table td {
+  padding: 13px 16px;
+  vertical-align: middle;
+  border-bottom: 1px solid var(--border-light);
+  font-size: 0.9rem;
+}
+
+.form-label {
+  font-weight: 600;
+  font-size: 0.88rem;
+  color: var(--text-main);
+  margin-bottom: 6px;
+}
+
+.form-select, .form-control {
+  border-radius: 10px;
+  padding: 10px 14px;
+  border: 1.5px solid #d1d5db;
+  font-size: 0.925rem;
+  color: var(--text-main);
+}
+
+.form-select:focus, .form-control:focus {
+  border-color: var(--accent-teal);
+  box-shadow: 0 0 0 3px rgba(13, 110, 110, 0.12);
+}
+
+/* 100% Light-Mode Uniform Footer */
+.footer-climate {
+  background-color: #ffffff;
+  color: var(--text-muted);
+  border-top: 1px solid var(--border-light);
+  padding: 32px 0;
+  margin-top: 64px;
+}
+
+@media (max-width: 991.98px) {
+  .navbar-climate .navbar-collapse {
+    background: #ffffff;
+    border: 1px solid var(--border-light);
+    border-radius: 12px;
+    padding: 12px;
+    margin-top: 10px;
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.08);
+  }
+  .nf-hero-scrim {
+    background:
+      linear-gradient(180deg, rgba(248, 250, 252, 0.25) 45%, var(--page-bg) 100%),
+      rgba(255, 255, 255, 0.85);
+  }
+}
+
+@media (max-width: 576px) {
+  .btn-climate-primary, .btn-climate-secondary {
+    width: 100%;
+    text-align: center;
+  }
+  .nf-hero {
+    min-height: 360px;
+  }
+}

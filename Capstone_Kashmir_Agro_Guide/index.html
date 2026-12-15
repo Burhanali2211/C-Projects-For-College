@@ -1,0 +1,289 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>KashAgri | Simple Farming Guide for Kashmir</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.2/css/all.min.css">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <!-- Clean Navigation Bar -->
+  <nav class="navbar navbar-expand-lg navbar-kashagri sticky-top">
+    <div class="container">
+      <a class="navbar-brand navbar-brand-badge" href="index.html">
+        <div class="brand-icon"><i class="fa-solid fa-seedling"></i></div>
+        <div>
+          <div class="brand-title">KashAgri</div>
+          <div class="brand-subtitle">Kashmir Farming Guide</div>
+        </div>
+      </a>
+      
+      <button class="navbar-toggler border-0 shadow-none" type="button" data-bs-toggle="collapse" data-bs-target="#navbarMain">
+        <i class="fa-solid fa-bars text-dark fs-4"></i>
+      </button>
+
+      <div class="collapse navbar-collapse" id="navbarMain">
+        <ul class="navbar-nav ms-auto mb-2 mb-lg-0 align-items-lg-center">
+          <li class="nav-item"><a class="nav-link active" href="index.html">Home</a></li>
+          <li class="nav-item"><a class="nav-link" href="soil-matcher.html">Land Matcher</a></li>
+          <li class="nav-item"><a class="nav-link" href="climate-seasons.html">Seasons</a></li>
+          <li class="nav-item"><a class="nav-link" href="crop-directory.html">Crops</a></li>
+          <li class="nav-item"><a class="nav-link" href="crop-doctor.html">Diseases & Sprays</a></li>
+          <li class="nav-item"><a class="nav-link" href="calculator.html">Calculator</a></li>
+          <li class="nav-item"><a class="nav-link" href="helpline.html">Help Centers</a></li>
+          <li class="nav-item"><a class="nav-link" href="about.html">About</a></li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Simple Hero Section -->
+  <section class="page-hero-banner">
+    <div class="container">
+      <div class="row align-items-center g-4">
+        <div class="col-lg-7">
+          <h1 class="mb-3">Grow the Right Crop on Your Kashmir Land</h1>
+          <p class="lead mb-4">
+            A simple guide for Kashmir farmers and students. Check what grows best in your soil (<em>Wudar, Gurti, Bahil</em>), follow Kashmir's 6 seasons, and protect your crops from common diseases.
+          </p>
+          <div class="d-flex flex-wrap gap-3">
+            <a href="soil-matcher.html" class="btn btn-agro-primary">
+              Check Your Land & Soil
+            </a>
+            <a href="crop-doctor.html" class="btn btn-agro-secondary">
+              See Spray Calendar
+            </a>
+          </div>
+        </div>
+
+        <div class="col-lg-5">
+          <div class="hero-photo-card">
+            <img src="images/hero-kashmir-farm.jpg" alt="Kashmir Valley farmland and apple orchards">
+            <div class="p-3">
+              <div class="small text-muted mb-1"><strong>Why this helps:</strong></div>
+              <p class="small text-secondary mb-2">
+                Saffron rots in wet <em>Gurti</em> clay, and Rice dries up on high <em>Wudar</em> land. Check your soil before you plant.
+              </p>
+              <div class="p-2 bg-light rounded-3 border d-flex justify-content-between small">
+                <span class="text-muted">Season Now:</span>
+                <strong class="text-success" id="hero-season-name">Loading...</strong>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Live Season Strip -->
+  <div class="container">
+    <div id="current-season-banner"></div>
+  </div>
+
+  <!-- Main Tools Grid -->
+  <section class="py-3">
+    <div class="container">
+      <div class="mb-4">
+        <h2 class="fw-bold mb-1">Tools on This Website</h2>
+        <p class="text-muted small">Click any box below to open that tool.</p>
+      </div>
+
+      <div class="row g-4 mb-5">
+        <div class="col-md-6 col-lg-4">
+          <div class="feature-box card-hover">
+            <div class="feature-icon-wrapper"><i class="fa-solid fa-layer-group"></i></div>
+            <h5 class="fw-bold mb-2">1. Land & Soil Matcher</h5>
+            <p class="text-secondary small mb-3 flex-grow-1">
+              Pick your soil type (Wudar, Gurti, Bahil, Sekot, or Lake land) to see what grows well and what will rot.
+            </p>
+            <a href="soil-matcher.html" class="btn btn-outline-success btn-sm w-100 fw-semibold">Open Land Matcher</a>
+          </div>
+        </div>
+
+        <div class="col-md-6 col-lg-4">
+          <div class="feature-box card-hover">
+            <div class="feature-icon-wrapper" style="background:#e0f2fe; color:#0369a1;"><i class="fa-solid fa-cloud-sun"></i></div>
+            <h5 class="fw-bold mb-2">2. Kashmir Weather & Seasons</h5>
+            <p class="text-secondary small mb-3 flex-grow-1">
+              Learn Kashmir's 6 local seasons (Sonth to Chilla-i-Kalan) and see a simple month-by-month work chart.
+            </p>
+            <a href="climate-seasons.html" class="btn btn-outline-primary btn-sm w-100 fw-semibold">Open Seasons Guide</a>
+          </div>
+        </div>
+
+        <div class="col-md-6 col-lg-4">
+          <div class="feature-box card-hover">
+            <div class="feature-icon-wrapper" style="background:#fef3c7; color:#b45309;"><i class="fa-solid fa-apple-whole"></i></div>
+            <h5 class="fw-bold mb-2">3. Easy Crop Guide</h5>
+            <p class="text-secondary small mb-3 flex-grow-1">
+              Photos and simple details for 9 Kashmir crops: Apple, Saffron, Walnut, Almond, Rice, Mustard, Cherry, Haakh, and Nadru.
+            </p>
+            <a href="crop-directory.html" class="btn btn-outline-warning btn-sm w-100 fw-semibold text-dark">Open Crop Guide</a>
+          </div>
+        </div>
+
+        <div class="col-md-6 col-lg-4">
+          <div class="feature-box card-hover">
+            <div class="feature-icon-wrapper" style="background:#fee2e2; color:#dc2626;"><i class="fa-solid fa-stethoscope"></i></div>
+            <h5 class="fw-bold mb-2">4. Diseases & Spray Chart</h5>
+            <p class="text-secondary small mb-3 flex-grow-1">
+              Spot black spots (Scab), bark crust, cotton bugs, and bulb rot early, plus a 7-step Apple Spray Calendar.
+            </p>
+            <a href="crop-doctor.html" class="btn btn-outline-danger btn-sm w-100 fw-semibold">Open Disease Guide</a>
+          </div>
+        </div>
+
+        <div class="col-md-6 col-lg-4">
+          <div class="feature-box card-hover">
+            <div class="feature-icon-wrapper" style="background:#f3f4f6; color:#374151;"><i class="fa-solid fa-calculator"></i></div>
+            <h5 class="fw-bold mb-2">5. Kanal & Fertilizer Calc</h5>
+            <p class="text-secondary small mb-3 flex-grow-1">
+              Enter your land size in Kanals or Marlas and see how many kg and bags of Urea, DAP, Potash, and cow dung you need.
+            </p>
+            <a href="calculator.html" class="btn btn-outline-secondary btn-sm w-100 fw-semibold">Open Calculator</a>
+          </div>
+        </div>
+
+        <div class="col-md-6 col-lg-4">
+          <div class="feature-box card-hover">
+            <div class="feature-icon-wrapper" style="background:#dcfce7; color:#15803d;"><i class="fa-solid fa-headset"></i></div>
+            <h5 class="fw-bold mb-2">6. District Help Centers</h5>
+            <p class="text-secondary small mb-3 flex-grow-1">
+              Find local KVK agriculture offices across Kashmir and learn 4 simple steps to take a soil sample.
+            </p>
+            <a href="helpline.html" class="btn btn-outline-success btn-sm w-100 fw-semibold">See Help Centers</a>
+          </div>
+        </div>
+      </div>
+
+      <!-- Featured Crops Photo Strip -->
+      <div class="mb-5">
+        <div class="d-flex justify-content-between align-items-end mb-3">
+          <h3 class="fw-bold mb-0">Popular Crops in Kashmir</h3>
+          <a href="crop-directory.html" class="btn btn-sm btn-outline-success fw-semibold">See All 9 Crops</a>
+        </div>
+        <div class="row g-3">
+          <div class="col-6 col-md-3">
+            <a href="crop-directory.html" class="text-decoration-none">
+              <div class="card border-0 shadow-sm card-hover overflow-hidden rounded-3">
+                <img src="images/crop-apple.jpg" alt="Kashmir Apple" class="gallery-thumb">
+                <div class="p-2 text-center bg-white">
+                  <strong class="text-dark small d-block">Apple (Tsoonth)</strong>
+                </div>
+              </div>
+            </a>
+          </div>
+          <div class="col-6 col-md-3">
+            <a href="crop-directory.html" class="text-decoration-none">
+              <div class="card border-0 shadow-sm card-hover overflow-hidden rounded-3">
+                <img src="images/crop-saffron.jpg" alt="Kashmir Saffron" class="gallery-thumb">
+                <div class="p-2 text-center bg-white">
+                  <strong class="text-dark small d-block">Saffron (Kong)</strong>
+                </div>
+              </div>
+            </a>
+          </div>
+          <div class="col-6 col-md-3">
+            <a href="crop-directory.html" class="text-decoration-none">
+              <div class="card border-0 shadow-sm card-hover overflow-hidden rounded-3">
+                <img src="images/crop-paddy.jpg" alt="Kashmir Rice" class="gallery-thumb">
+                <div class="p-2 text-center bg-white">
+                  <strong class="text-dark small d-block">Rice (Shali)</strong>
+                </div>
+              </div>
+            </a>
+          </div>
+          <div class="col-6 col-md-3">
+            <a href="crop-directory.html" class="text-decoration-none">
+              <div class="card border-0 shadow-sm card-hover overflow-hidden rounded-3">
+                <img src="images/crop-walnut.jpg" alt="Kashmir Walnut" class="gallery-thumb">
+                <div class="p-2 text-center bg-white">
+                  <strong class="text-dark small d-block">Walnut (Doon)</strong>
+                </div>
+              </div>
+            </a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- District Quick Inspector -->
+  <section class="py-5 bg-white border-top border-bottom">
+    <div class="container">
+      <div class="row align-items-center mb-4">
+        <div class="col-md-7">
+          <h3 class="fw-bold mb-1">Check Your District's Soil & Crops</h3>
+          <p class="text-muted small mb-0">Pick any district in Kashmir to see its main soil types and top crops.</p>
+        </div>
+        <div class="col-md-5 mt-3 mt-md-0">
+          <select id="district-select-overview" class="form-select">
+            <option value="Pulwama" selected>Pulwama (Saffron & Apples)</option>
+            <option value="Shopian">Shopian (Apple Bowl)</option>
+            <option value="Baramulla">Baramulla (Sopore Fruit Market)</option>
+            <option value="Anantnag">Anantnag (Rice & Mushkbudji)</option>
+            <option value="Budgam">Budgam (Almonds & Vegetables)</option>
+            <option value="Srinagar">Srinagar (Dal Lake Vegetables)</option>
+            <option value="Ganderbal">Ganderbal (Cherries & Grapes)</option>
+            <option value="Kulgam">Kulgam (Rice & Orchards)</option>
+            <option value="Kupwara">Kupwara (Walnut Capital)</option>
+            <option value="Bandipora">Bandipora (Wular Lake Belt)</option>
+          </select>
+        </div>
+      </div>
+
+      <div id="district-info-display"></div>
+    </div>
+  </section>
+
+  <!-- Clean Footer -->
+  <footer class="footer-kashagri">
+    <div class="container">
+      <div class="row g-4">
+        <div class="col-lg-5 col-md-6">
+          <div class="d-flex align-items-center gap-2 mb-2">
+            <span class="text-white fw-bold fs-5">KashAgri</span>
+          </div>
+          <p class="small text-light opacity-75 mb-0">
+            A simple farming and land guide for Kashmir. Built for 3rd Semester Capstone Project using HTML, CSS, Bootstrap 5, and JavaScript.
+          </p>
+        </div>
+
+        <div class="col-lg-3 col-md-3 col-6">
+          <h5>Pages</h5>
+          <ul>
+            <li><a href="soil-matcher.html">Land Matcher</a></li>
+            <li><a href="climate-seasons.html">Seasons</a></li>
+            <li><a href="crop-directory.html">Crops</a></li>
+            <li><a href="crop-doctor.html">Diseases & Sprays</a></li>
+          </ul>
+        </div>
+
+        <div class="col-lg-4 col-md-3 col-6">
+          <h5>More</h5>
+          <ul>
+            <li><a href="calculator.html">Kanal Calculator</a></li>
+            <li><a href="helpline.html">Help Centers</a></li>
+            <li><a href="about.html">About This Project</a></li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="footer-bottom d-flex flex-column flex-md-row justify-content-between align-items-center">
+        <div>&copy; 2026 KashAgri — 3rd Semester Capstone Project</div>
+        <div>Easy English &bull; Mobile Friendly &bull; VPS Ready</div>
+      </div>
+    </div>
+  </footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="js/data.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>

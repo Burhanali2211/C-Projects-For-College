@@ -45,8 +45,8 @@ gcc bank_system.c -o bank_system.exe
    - `do-while` loop for keeping the main menu active until user explicitly selects option `6` (Exit).
    - `switch-case` statement for cleanly dispatching user menu choices.
 
-3. **Input Buffer Management**:
-   - Uses `while(getchar() != '\n');` to discard unexpected non-numeric characters so the program does not enter an infinite loop if a letter is typed into a numeric prompt.
+3. **Global Variables & State Tracking**:
+   - Variables like `accountNumber`, `pin`, and `balance` are declared globally at the top so any function (`depositMoney`, `withdrawMoney`, `changePin`) can read and update them without needing complex pointer syntax.
 
 ---
 
@@ -63,8 +63,10 @@ gcc bank_system.c -o bank_system.exe
 ### Q3: "Why did you use a `do-while` loop in `main()` instead of a standard `while` loop?"
 > **Answer**: A `do-while` loop guarantees that the body of the loop executes at least once. This is the standard choice for menu-driven programs because we always want to show the menu to the user at least once before checking if they want to exit (`choice != 6`).
 
-### Q4: "What does `while (getchar() != '\n');` do?"
-> **Answer**: If the user accidentally enters invalid input (like letters instead of numbers), characters stay trapped in the input buffer, which can cause `scanf` to misbehave repeatedly. This line clears the buffer up to the newline, keeping the program robust and crash-free.
+### Q4: "Why did you use global variables for balance and pin?"
+> **Answer**: Declaring them globally allows every function (`depositMoney`, `withdrawMoney`, `changePin`, etc.) to directly access and update account values without passing complex pointers or parameters between functions, keeping the code clean and easy to maintain.
 
 ### Q5: "What makes this project practical for real-world scenarios?"
 > **Answer**: It models real business logic: credential verification, account balance state preservation, error handling for negative deposits, boundary checks on PIN length, and a clear user interface.
+
+

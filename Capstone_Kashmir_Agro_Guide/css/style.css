@@ -1,0 +1,387 @@
+/* ==========================================================================
+   KashAgri - Clean, Simple, Google-Sans-Style Design System
+   ========================================================================== */
+
+:root {
+  --primary-dark: #14362b;
+  --accent-green: #1e6b4b;
+  --accent-green-hover: #155238;
+  --leaf-soft: #eef7f2;
+  --leaf-border: #cce3d6;
+  --saffron-gold: #c27803;
+  --text-main: #1f2937;
+  --text-muted: #6b7280;
+  --border-light: #e5e7eb;
+  --page-bg: #f9fafb;
+  --card-bg: #ffffff;
+  --danger-red: #dc2626;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+  background-color: var(--page-bg);
+  color: var(--text-main);
+  line-height: 1.65;
+  margin: 0;
+  padding: 0;
+  -webkit-font-smoothing: antialiased;
+}
+
+h1, h2, h3, h4, h5, h6 {
+  font-weight: 700;
+  letter-spacing: -0.02em;
+  color: var(--text-main);
+}
+
+/* -------------------------------------------------------------------------- */
+/* Clean Single Navigation Bar                                                */
+/* -------------------------------------------------------------------------- */
+.navbar-kashagri {
+  background-color: #ffffff !important;
+  border-bottom: 1px solid var(--border-light);
+  padding: 12px 0;
+}
+
+.navbar-brand-badge {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  text-decoration: none;
+}
+
+.brand-icon {
+  width: 38px;
+  height: 38px;
+  background: var(--accent-green);
+  border-radius: 10px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: #ffffff;
+  font-size: 1.1rem;
+}
+
+.brand-title {
+  color: var(--primary-dark);
+  font-weight: 800;
+  font-size: 1.2rem;
+  line-height: 1.1;
+}
+
+.brand-subtitle {
+  color: var(--text-muted);
+  font-size: 0.72rem;
+  font-weight: 600;
+}
+
+.navbar-kashagri .nav-link {
+  color: #4b5563 !important;
+  font-weight: 600;
+  font-size: 0.9rem;
+  padding: 8px 13px !important;
+  border-radius: 8px;
+  transition: background-color 0.15s ease, color 0.15s ease;
+  white-space: nowrap;
+}
+
+.navbar-kashagri .nav-link:hover {
+  color: var(--accent-green) !important;
+  background-color: var(--leaf-soft);
+}
+
+.navbar-kashagri .nav-link.active {
+  color: var(--accent-green) !important;
+  background-color: var(--leaf-soft);
+}
+
+/* -------------------------------------------------------------------------- */
+/* Clean Page Header                                                          */
+/* -------------------------------------------------------------------------- */
+.page-hero-banner {
+  background-color: #ffffff;
+  padding: 40px 0 34px 0;
+  margin-bottom: 28px;
+  border-bottom: 1px solid var(--border-light);
+}
+
+.page-hero-banner h1 {
+  font-weight: 800;
+  font-size: clamp(1.65rem, 3vw, 2.35rem);
+  color: var(--primary-dark);
+  line-height: 1.2;
+}
+
+.page-hero-banner p.lead {
+  font-size: 1.02rem;
+  color: var(--text-muted);
+  max-width: 680px;
+  font-weight: 400;
+}
+
+/* Buttons */
+.btn-agro-primary {
+  background-color: var(--accent-green);
+  color: #ffffff;
+  font-weight: 600;
+  border: 1px solid var(--accent-green);
+  padding: 11px 24px;
+  border-radius: 10px;
+  transition: all 0.15s ease;
+}
+
+.btn-agro-primary:hover {
+  background-color: var(--accent-green-hover);
+  color: #ffffff;
+  border-color: var(--accent-green-hover);
+}
+
+.btn-agro-secondary {
+  background-color: #ffffff;
+  color: var(--accent-green);
+  font-weight: 600;
+  border: 1.5px solid var(--leaf-border);
+  padding: 11px 24px;
+  border-radius: 10px;
+  transition: all 0.15s ease;
+}
+
+.btn-agro-secondary:hover {
+  background-color: var(--leaf-soft);
+  color: var(--accent-green-hover);
+  border-color: var(--accent-green);
+}
+
+/* -------------------------------------------------------------------------- */
+/* Season Strip                                                               */
+/* -------------------------------------------------------------------------- */
+.alert-custom-season {
+  background-color: #ffffff;
+  border: 1px solid var(--leaf-border);
+  border-left: 4px solid var(--accent-green);
+}
+
+.season-badge {
+  padding: 5px 12px;
+  border-radius: 20px;
+  font-weight: 700;
+  font-size: 0.8rem;
+  white-space: nowrap;
+}
+
+.badge-spring { background-color: #dcfce7; color: #166534; }
+.badge-summer { background-color: #fef3c7; color: #92400e; }
+.badge-monsoon { background-color: #e0f2fe; color: #075985; }
+.badge-autumn { background-color: #ffedd5; color: #9a3412; }
+.badge-winter { background-color: #f1f5f9; color: #334155; }
+
+/* -------------------------------------------------------------------------- */
+/* Cards & Images                                                             */
+/* -------------------------------------------------------------------------- */
+.card-hover {
+  transition: transform 0.15s ease, box-shadow 0.15s ease, border-color 0.15s ease;
+}
+
+.card-hover:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 8px 22px rgba(0, 0, 0, 0.05) !important;
+  border-color: var(--leaf-border) !important;
+}
+
+.feature-box {
+  background: #ffffff;
+  padding: 24px;
+  border-radius: 14px;
+  border: 1px solid var(--border-light);
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+}
+
+.feature-icon-wrapper {
+  width: 44px;
+  height: 44px;
+  border-radius: 10px;
+  background: var(--leaf-soft);
+  color: var(--accent-green);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 1.2rem;
+  margin-bottom: 14px;
+}
+
+.crop-card {
+  border: 1px solid var(--border-light) !important;
+  border-radius: 14px;
+  background: #ffffff;
+  overflow: hidden;
+  transition: all 0.15s ease;
+}
+
+.crop-card:hover {
+  border-color: var(--leaf-border) !important;
+  box-shadow: 0 8px 22px rgba(0, 0, 0, 0.06) !important;
+}
+
+.disease-card {
+  border: 1px solid #fecaca !important;
+  border-top: 4px solid var(--danger-red) !important;
+  border-radius: 14px;
+  background: #ffffff;
+}
+
+.hero-photo-card {
+  border-radius: 16px;
+  overflow: hidden;
+  border: 1px solid var(--border-light);
+  background: #ffffff;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.05);
+}
+
+.hero-photo-card img {
+  width: 100%;
+  height: 240px;
+  object-fit: cover;
+  display: block;
+}
+
+.season-photo-strip {
+  width: 100%;
+  height: 145px;
+  object-fit: cover;
+  border-bottom: 1px solid var(--border-light);
+}
+
+.gallery-thumb {
+  width: 100%;
+  height: 155px;
+  object-fit: cover;
+}
+
+/* -------------------------------------------------------------------------- */
+/* Tables & Forms                                                             */
+/* -------------------------------------------------------------------------- */
+.custom-table {
+  background: #ffffff;
+  margin-bottom: 0;
+}
+
+.custom-table th {
+  background-color: #f3f4f6;
+  color: var(--text-main);
+  font-weight: 700;
+  font-size: 0.85rem;
+  padding: 13px 16px;
+  border-bottom: 2px solid var(--border-light);
+}
+
+.custom-table td {
+  padding: 13px 16px;
+  vertical-align: middle;
+  border-bottom: 1px solid var(--border-light);
+  font-size: 0.9rem;
+}
+
+.form-label {
+  font-weight: 600;
+  font-size: 0.88rem;
+  color: var(--text-main);
+  margin-bottom: 6px;
+}
+
+.form-select, .form-control {
+  border-radius: 10px;
+  padding: 10px 14px;
+  border: 1.5px solid #d1d5db;
+  font-size: 0.925rem;
+  color: var(--text-main);
+}
+
+.form-select:focus, .form-control:focus {
+  border-color: var(--accent-green);
+  box-shadow: 0 0 0 3px rgba(30, 107, 75, 0.12);
+}
+
+/* -------------------------------------------------------------------------- */
+/* Clean Footer                                                               */
+/* -------------------------------------------------------------------------- */
+.footer-kashagri {
+  background-color: var(--primary-dark);
+  color: #d1d5db;
+  padding: 40px 0 22px 0;
+  margin-top: 56px;
+}
+
+.footer-kashagri h5 {
+  color: #ffffff;
+  font-size: 0.95rem;
+  font-weight: 700;
+  margin-bottom: 12px;
+}
+
+.footer-kashagri ul {
+  list-style: none;
+  padding-left: 0;
+}
+
+.footer-kashagri ul li {
+  margin-bottom: 6px;
+}
+
+.footer-kashagri ul li a {
+  color: #d1d5db;
+  text-decoration: none;
+  font-size: 0.85rem;
+}
+
+.footer-kashagri ul li a:hover {
+  color: #ffffff;
+  text-decoration: underline;
+}
+
+.footer-bottom {
+  border-top: 1px solid rgba(255, 255, 255, 0.12);
+  padding-top: 16px;
+  margin-top: 24px;
+  font-size: 0.82rem;
+  color: #9ca3af;
+}
+
+/* -------------------------------------------------------------------------- */
+/* Mobile & Print                                                             */
+/* -------------------------------------------------------------------------- */
+@media (max-width: 991.98px) {
+  .navbar-kashagri .navbar-collapse {
+    background: #ffffff;
+    border: 1px solid var(--border-light);
+    border-radius: 12px;
+    padding: 12px;
+    margin-top: 10px;
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.08);
+  }
+
+  .page-hero-banner {
+    padding: 26px 0 22px 0;
+  }
+}
+
+@media (max-width: 576px) {
+  .btn-agro-primary, .btn-agro-secondary {
+    width: 100%;
+    text-align: center;
+  }
+}
+
+@media print {
+  .navbar, .footer-kashagri, .btn, #soil-matcher-form {
+    display: none !important;
+  }
+  body {
+    background: #ffffff !important;
+    color: #000000 !important;
+  }
+}

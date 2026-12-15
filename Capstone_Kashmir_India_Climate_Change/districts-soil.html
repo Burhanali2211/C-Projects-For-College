@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Kashmir Districts &amp; Soil Guide | ClimateWatch</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.2/css/all.min.css">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <nav class="navbar navbar-expand-lg navbar-climate sticky-top">
+    <div class="container">
+      <a class="brand-badge" href="index.html">
+        <div class="brand-icon"><i class="fa-solid fa-earth-asia"></i></div>
+        <div>
+          <div class="brand-title">ClimateWatch</div>
+          <div class="brand-subtitle">Kashmir &amp; India</div>
+        </div>
+      </a>
+      <button class="navbar-toggler border-0 shadow-none" type="button" data-bs-toggle="collapse" data-bs-target="#navbarMain">
+        <i class="fa-solid fa-bars text-dark fs-4"></i>
+      </button>
+      <div class="collapse navbar-collapse" id="navbarMain">
+        <ul class="navbar-nav ms-auto mb-2 mb-lg-0 align-items-lg-center">
+          <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
+          <li class="nav-item"><a class="nav-link" href="monitoring.html">Monitoring</a></li>
+          <li class="nav-item"><a class="nav-link" href="predictor.html">Weather Predictor</a></li>
+          <li class="nav-item"><a class="nav-link active" href="districts-soil.html">Districts &amp; Soil</a></li>
+          <li class="nav-item"><a class="nav-link" href="kashmir-impacts.html">Kashmir</a></li>
+          <li class="nav-item"><a class="nav-link" href="india-impacts.html">India</a></li>
+          <li class="nav-item"><a class="nav-link" href="calculator.html">Calculator</a></li>
+          <li class="nav-item"><a class="nav-link" href="solutions.html">Awareness</a></li>
+          <li class="nav-item"><a class="nav-link" href="about.html">About</a></li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <header class="nf-hero nf-hero-sm">
+    <img src="images/crop-paddy.jpg" alt="Kashmir Valley fields and soil" class="nf-hero-bg">
+    <div class="nf-hero-scrim"></div>
+    <div class="nf-hero-content">
+      <div class="container">
+        <span class="badge bg-white text-dark border px-3 py-1 rounded-pill mb-2 shadow-sm">10 Districts &bull; 6 Soils</span>
+        <h1 class="mb-2">Kashmir Districts &amp; Soil Guide</h1>
+        <p class="lead mb-0">
+          Pick any district in Kashmir or any local soil type (<em>Wudar, Gurti, Bahil, Sekot, Surzamin, Dandoor</em>) to see what grows best and how climate change affects it.
+        </p>
+      </div>
+    </div>
+  </header>
+
+  <main class="container mb-5">
+    <!-- 10-District Explorer -->
+    <div class="clean-card p-4 mb-5 bg-white">
+      <div class="row align-items-center mb-3">
+        <div class="col-md-7">
+          <h3 class="fw-bold mb-1">1. Check All 10 Kashmir Districts</h3>
+          <p class="text-muted small mb-0">Choose a district to see its soils, top crops, fruit market, and local climate risk.</p>
+        </div>
+        <div class="col-md-5 mt-3 mt-md-0">
+          <select id="cw-district-select" class="form-select">
+            <option value="Srinagar">Srinagar (Dal Lake &amp; Vegetables)</option>
+            <option value="Pulwama" selected>Pulwama (Saffron &amp; Apples)</option>
+            <option value="Shopian">Shopian (Apple Bowl)</option>
+            <option value="Baramulla">Baramulla (Sopore Fruit Hub)</option>
+            <option value="Anantnag">Anantnag (Rice &amp; Lidder Glacier)</option>
+            <option value="Budgam">Budgam (Almonds &amp; Vegetables)</option>
+            <option value="Kulgam">Kulgam (Rice Plains &amp; Orchards)</option>
+            <option value="Kupwara">Kupwara (Walnut &amp; Forest Capital)</option>
+            <option value="Ganderbal">Ganderbal (Cherries &amp; Grapes)</option>
+            <option value="Bandipora">Bandipora (Wular Lake Belt)</option>
+          </select>
+        </div>
+      </div>
+      <div id="cw-district-display"></div>
+    </div>
+
+    <!-- 6-Soil Interactive Matcher -->
+    <div class="clean-card p-4 mb-5 bg-white">
+      <div class="row align-items-center mb-3">
+        <div class="col-md-7">
+          <h3 class="fw-bold mb-1">2. Check All 6 Kashmir Soil Types</h3>
+          <p class="text-muted small mb-0">See which crops grow well, which ones rot, and how weather changes affect each soil.</p>
+        </div>
+        <div class="col-md-5 mt-3 mt-md-0">
+          <select id="cw-soil-select" class="form-select">
+            <option value="karewa" selected>Wudar / Karewa (High Flat Dry Land)</option>
+            <option value="gurti">Gurti (Low Heavy Clay Land)</option>
+            <option value="bahil">Bahil (Rich Soft River Loam)</option>
+            <option value="sekot">Sekot (Light Sandy Soil Near Streams)</option>
+            <option value="surzamin">Surzamin / Nambal (Wet Lake &amp; Marsh Land)</option>
+            <option value="dandoor">Dandoor / Kandi (Stony Hill Slope)</option>
+          </select>
+        </div>
+      </div>
+      <div id="cw-soil-display"></div>
+    </div>
+
+    <!-- Complete Soil Summary Table -->
+    <div class="clean-card overflow-hidden bg-white">
+      <div class="p-4 border-bottom">
+        <h4 class="fw-bold mb-0">Quick Summary of All 6 Kashmir Soils</h4>
+      </div>
+      <div class="table-responsive">
+        <table class="table table-hover mb-0 custom-table">
+          <thead>
+            <tr>
+              <th>Local Name</th>
+              <th>Meaning</th>
+              <th>Water Behaviour</th>
+              <th>Best Crops</th>
+              <th>Do Not Plant</th>
+            </tr>
+          </thead>
+          <tbody id="cw-soil-table-body"></tbody>
+        </table>
+      </div>
+    </div>
+  </main>
+
+  <footer class="footer-climate">
+    <div class="container d-flex flex-column flex-md-row justify-content-between align-items-center gap-2 small">
+      <div>&copy; 2026 <strong>ClimateWatch</strong> &mdash; Kashmir &amp; India Climate Change Project</div>
+      <div>Light Mode &bull; Simple English &bull; Real Kashmir Data</div>
+    </div>
+  </footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="js/data.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>

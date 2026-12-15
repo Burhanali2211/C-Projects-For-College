@@ -49,9 +49,9 @@
   > *"How did we engineer this using Design Thinking? We followed the 5 iterative stages:*  
   > 1. *In **Empathise**, we observed real student pain points — lecture tardiness caused by banking lines, and cashier fatigue.*  
   > 2. *In **Define**, we framed the exact design problem: students need an offline, tamper-proof terminal where core banking executes in under 5 seconds.*  
-  > 3. *In **Ideate**, we brainstormed the computational logic: 3-attempt brute-force lockouts, buffer-flushing loops, and non-negative guardrails.*  
+  > 3. *In **Ideate**, we brainstormed the computational logic: 3-attempt brute-force lockouts, negative value validation, and overdraft guardrails.*  
   > 4. *In **Prototype**, we developed a clean, modular terminal engine in C using a stateful `do-while` menu and isolated function handlers.*  
-  > 5. *In **Test**, we stressed every edge case: What if someone types letters instead of numbers? What if someone withdraws $8,000 when they only have $5,000?*  
+  > 5. *In **Test**, we stressed every edge case: What if someone enters negative amounts? What if someone withdraws $8,000 when they only have $5,000?*  
   > *Design thinking is a continuous loop, not a one-way street. Every edge-case test made the code tighter."*
 
 ---
@@ -60,10 +60,10 @@
 - **Visuals**: Mint backdrop, dark teal table header, 5 structured comparison rows, takeaway banner.
 - **What to say**:
   > *"This slide summarizes the tangible difference between the old manual counter and our Campus Mini-ATM:*  
-  > - *In **Authentication**, the old counter uses physical signatures that are easily faked. The Mini-ATM enforces a 4-digit encrypted PIN with automatic lockout after 3 wrong tries.*  
+  > - *In **Authentication**, the old counter uses physical signatures that are easily faked. The Mini-ATM enforces a 4-digit PIN with automatic lockout after 3 wrong tries.*  
   > - *In **Speed**, 15 to 20 minutes in a crowded line is reduced to sub-second execution at the terminal.*  
   > - *In **Overdraft Protection**, human bookkeepers can make subtraction slips. Our code runs real-time condition checking — if `amount > balance`, withdrawal is rejected on the spot.*  
-  > - *In **Error Recovery**, handwritten registers require scratch-outs. Our system uses `while (getchar() != '\n');` to instantly flush bad input.*  
+  > - *In **Error Handling**, handwritten registers require scratch-outs. Our system automatically validates deposit and withdrawal amounts, rejecting negative values on the fly.*  
   > - *In **Account Auditing**, instead of waiting for passbook printing, students generate an instant snapshot statement on demand."*
 
 ---
@@ -91,8 +91,8 @@
 
 ## 🎯 Quick Teacher Viva Answers (Memorize These 4 Keys!)
 
-1. **Q: Why did you use `while (getchar() != '\n');`?**
-   - **Answer**: *"When `scanf` expects a number (`%d`) and the user accidentally presses letters like 'abc', `scanf` fails and leaves those characters stuck in the input buffer (`stdin`). Without clearing it, the next loop reads the exact same character again, causing an infinite loop. Calling `getchar()` repeatedly until the newline flushes that garbage out safely."*
+1. **Q: How does input validation work in deposit and withdrawal?**
+   - **Answer**: *"Before updating `balance`, we check if the entered amount is positive (`amount <= 0`). For withdrawals, we also check if `amount > balance` to prevent overdrafts. If valid, the math runs; if invalid, it displays an error message and leaves the balance untouched."*
 
 2. **Q: Why use a `do-while` loop in `main()` instead of `while`?**
    - **Answer**: *"An ATM must always display the interactive menu to the user at least once before evaluating whether they chose option 6 (Exit). A standard `while` checks the condition at the top, whereas `do-while` executes the body first and evaluates at the bottom."*

@@ -1,0 +1,481 @@
+----------------------------------------
+Exception occurred during processing of request from ('127.0.0.1', 60073)
+Traceback (most recent call last):
+  File "D:\Development\Tools & Scripts\Friends C Projects\Kashmir_Green_Impact\kgi\server.py", line 81, in do_GET
+    return self._send(200, json.dumps(run_scenario(q)))
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\Development\Tools & Scripts\Friends C Projects\Kashmir_Green_Impact\kgi\server.py", line 67, in _send
+    self.wfile.write(data)
+  File "C:\Users\Ali\AppData\Local\Programs\Python\Python312\Lib\socketserver.py", line 840, in write
+    self._sock.sendall(b)
+ConnectionAbortedError: [WinError 10053] An established connection was aborted by the software in your host machine
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "C:\Users\Ali\AppData\Local\Programs\Python\Python312\Lib\socketserver.py", line 692, in process_request_thread
+    self.finish_request(request, client_address)
+  File "C:\Users\Ali\AppData\Local\Programs\Python\Python312\Lib\socketserver.py", line 362, in finish_request
+    self.RequestHandlerClass(request, client_address, self)
+  File "C:\Users\Ali\AppData\Local\Programs\Python\Python312\Lib\socketserver.py", line 761, in __init__
+    self.handle()
+  File "C:\Users\Ali\AppData\Local\Programs\Python\Python312\Lib\http\server.py", line 436, in handle
+    self.handle_one_request()
+  File "C:\Users\Ali\AppData\Local\Programs\Python\Python312\Lib\http\server.py", line 424, in handle_one_request
+    method()
+  File "D:\Development\Tools & Scripts\Friends C Projects\Kashmir_Green_Impact\kgi\server.py", line 100, in do_GET
+    self._send(500, json.dumps({"error": f"{type(e).__name__}: {e}"}))
+  File "D:\Development\Tools & Scripts\Friends C Projects\Kashmir_Green_Impact\kgi\server.py", line 66, in _send
+    self.end_headers()
+  File "C:\Users\Ali\AppData\Local\Programs\Python\Python312\Lib\http\server.py", line 538, in end_headers
+    self.flush_headers()
+  File "C:\Users\Ali\AppData\Local\Programs\Python\Python312\Lib\http\server.py", line 542, in flush_headers
+    self.wfile.write(b"".join(self._headers_buffer))
+  File "C:\Users\Ali\AppData\Local\Programs\Python\Python312\Lib\socketserver.py", line 840, in write
+    self._sock.sendall(b)
+ConnectionAbortedError: [WinError 10053] An established connection was aborted by the software in your host machine
+----------------------------------------
+----------------------------------------
+Exception occurred during processing of request from ('127.0.0.1', 50809)
+Traceback (most recent call last):
+  File "D:\Development\Tools & Scripts\Friends C Projects\Kashmir_Green_Impact\kgi\server.py", line 81, in do_GET
+    return self._send(200, json.dumps(run_scenario(q)))
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\Development\Tools & Scripts\Friends C Projects\Kashmir_Green_Impact\kgi\server.py", line 67, in _send
+    self.wfile.write(data)
+  File "C:\Users\Ali\AppData\Local\Programs\Python\Python312\Lib\socketserver.py", line 840, in write
+    self._sock.sendall(b)
+ConnectionAbortedError: [WinError 10053] An established connection was aborted by the software in your host machine
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "C:\Users\Ali\AppData\Local\Programs\Python\Python312\Lib\socketserver.py", line 692, in process_request_thread
+    self.finish_request(request, client_address)
+  File "C:\Users\Ali\AppData\Local\Programs\Python\Python312\Lib\socketserver.py", line 362, in finish_request
+    self.RequestHandlerClass(request, client_address, self)
+  File "C:\Users\Ali\AppData\Local\Programs\Python\Python312\Lib\socketserver.py", line 761, in __init__
+    self.handle()
+  File "C:\Users\Ali\AppData\Local\Programs\Python\Python312\Lib\http\server.py", line 436, in handle
+    self.handle_one_request()
+  File "C:\Users\Ali\AppData\Local\Programs\Python\Python312\Lib\http\server.py", line 424, in handle_one_request
+    method()
+  File "D:\Development\Tools & Scripts\Friends C Projects\Kashmir_Green_Impact\kgi\server.py", line 100, in do_GET
+    self._send(500, json.dumps({"error": f"{type(e).__name__}: {e}"}))
+  File "D:\Development\Tools & Scripts\Friends C Projects\Kashmir_Green_Impact\kgi\server.py", line 66, in _send
+    self.end_headers()
+  File "C:\Users\Ali\AppData\Local\Programs\Python\Python312\Lib\http\server.py", line 538, in end_headers
+    self.flush_headers()
+  File "C:\Users\Ali\AppData\Local\Programs\Python\Python312\Lib\http\server.py", line 542, in flush_headers
+    self.wfile.write(b"".join(self._headers_buffer))
+  File "C:\Users\Ali\AppData\Local\Programs\Python\Python312\Lib\socketserver.py", line 840, in write
+    self._sock.sendall(b)
+ConnectionAbortedError: [WinError 10053] An established connection was aborted by the software in your host machine
+----------------------------------------
+----------------------------------------
+Exception occurred during processing of request from ('127.0.0.1', 64599)
+Traceback (most recent call last):
+  File "D:\Development\Tools & Scripts\Friends C Projects\Kashmir_Green_Impact\kgi\server.py", line 81, in do_GET
+    return self._send(200, json.dumps(run_scenario(q)))
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\Development\Tools & Scripts\Friends C Projects\Kashmir_Green_Impact\kgi\server.py", line 67, in _send
+    self.wfile.write(data)
+  File "C:\Users\Ali\AppData\Local\Programs\Python\Python312\Lib\socketserver.py", line 840, in write
+    self._sock.sendall(b)
+ConnectionAbortedError: [WinError 10053] An established connection was aborted by the software in your host machine
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "C:\Users\Ali\AppData\Local\Programs\Python\Python312\Lib\socketserver.py", line 692, in process_request_thread
+    self.finish_request(request, client_address)
+  File "C:\Users\Ali\AppData\Local\Programs\Python\Python312\Lib\socketserver.py", line 362, in finish_request
+    self.RequestHandlerClass(request, client_address, self)
+  File "C:\Users\Ali\AppData\Local\Programs\Python\Python312\Lib\socketserver.py", line 761, in __init__
+    self.handle()
+  File "C:\Users\Ali\AppData\Local\Programs\Python\Python312\Lib\http\server.py", line 436, in handle
+    self.handle_one_request()
+  File "C:\Users\Ali\AppData\Local\Programs\Python\Python312\Lib\http\server.py", line 424, in handle_one_request
+    method()
+  File "D:\Development\Tools & Scripts\Friends C Projects\Kashmir_Green_Impact\kgi\server.py", line 100, in do_GET
+    self._send(500, json.dumps({"error": f"{type(e).__name__}: {e}"}))
+  File "D:\Development\Tools & Scripts\Friends C Projects\Kashmir_Green_Impact\kgi\server.py", line 66, in _send
+    self.end_headers()
+  File "C:\Users\Ali\AppData\Local\Programs\Python\Python312\Lib\http\server.py", line 538, in end_headers
+    self.flush_headers()
+  File "C:\Users\Ali\AppData\Local\Programs\Python\Python312\Lib\http\server.py", line 542, in flush_headers
+    self.wfile.write(b"".join(self._headers_buffer))
+  File "C:\Users\Ali\AppData\Local\Programs\Python\Python312\Lib\socketserver.py", line 840, in write
+    self._sock.sendall(b)
+ConnectionAbortedError: [WinError 10053] An established connection was aborted by the software in your host machine
+----------------------------------------
+----------------------------------------
+Exception occurred during processing of request from ('127.0.0.1', 59442)
+Traceback (most recent call last):
+  File "D:\Development\Tools & Scripts\Friends C Projects\Kashmir_Green_Impact\kgi\server.py", line 81, in do_GET
+    return self._send(200, json.dumps(run_scenario(q)))
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\Development\Tools & Scripts\Friends C Projects\Kashmir_Green_Impact\kgi\server.py", line 67, in _send
+    self.wfile.write(data)
+  File "C:\Users\Ali\AppData\Local\Programs\Python\Python312\Lib\socketserver.py", line 840, in write
+    self._sock.sendall(b)
+ConnectionAbortedError: [WinError 10053] An established connection was aborted by the software in your host machine
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "C:\Users\Ali\AppData\Local\Programs\Python\Python312\Lib\socketserver.py", line 692, in process_request_thread
+    self.finish_request(request, client_address)
+  File "C:\Users\Ali\AppData\Local\Programs\Python\Python312\Lib\socketserver.py", line 362, in finish_request
+    self.RequestHandlerClass(request, client_address, self)
+  File "C:\Users\Ali\AppData\Local\Programs\Python\Python312\Lib\socketserver.py", line 761, in __init__
+    self.handle()
+  File "C:\Users\Ali\AppData\Local\Programs\Python\Python312\Lib\http\server.py", line 436, in handle
+    self.handle_one_request()
+  File "C:\Users\Ali\AppData\Local\Programs\Python\Python312\Lib\http\server.py", line 424, in handle_one_request
+    method()
+  File "D:\Development\Tools & Scripts\Friends C Projects\Kashmir_Green_Impact\kgi\server.py", line 100, in do_GET
+    self._send(500, json.dumps({"error": f"{type(e).__name__}: {e}"}))
+  File "D:\Development\Tools & Scripts\Friends C Projects\Kashmir_Green_Impact\kgi\server.py", line 66, in _send
+    self.end_headers()
+  File "C:\Users\Ali\AppData\Local\Programs\Python\Python312\Lib\http\server.py", line 538, in end_headers
+    self.flush_headers()
+  File "C:\Users\Ali\AppData\Local\Programs\Python\Python312\Lib\http\server.py", line 542, in flush_headers
+    self.wfile.write(b"".join(self._headers_buffer))
+  File "C:\Users\Ali\AppData\Local\Programs\Python\Python312\Lib\socketserver.py", line 840, in write
+    self._sock.sendall(b)
+ConnectionAbortedError: [WinError 10053] An established connection was aborted by the software in your host machine
+----------------------------------------
+----------------------------------------
+Exception occurred during processing of request from ('127.0.0.1', 54290)
+Traceback (most recent call last):
+  File "D:\Development\Tools & Scripts\Friends C Projects\Kashmir_Green_Impact\kgi\server.py", line 81, in do_GET
+    return self._send(200, json.dumps(run_scenario(q)))
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\Development\Tools & Scripts\Friends C Projects\Kashmir_Green_Impact\kgi\server.py", line 67, in _send
+    self.wfile.write(data)
+  File "C:\Users\Ali\AppData\Local\Programs\Python\Python312\Lib\socketserver.py", line 840, in write
+    self._sock.sendall(b)
+ConnectionAbortedError: [WinError 10053] An established connection was aborted by the software in your host machine
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "C:\Users\Ali\AppData\Local\Programs\Python\Python312\Lib\socketserver.py", line 692, in process_request_thread
+    self.finish_request(request, client_address)
+  File "C:\Users\Ali\AppData\Local\Programs\Python\Python312\Lib\socketserver.py", line 362, in finish_request
+    self.RequestHandlerClass(request, client_address, self)
+  File "C:\Users\Ali\AppData\Local\Programs\Python\Python312\Lib\socketserver.py", line 761, in __init__
+    self.handle()
+  File "C:\Users\Ali\AppData\Local\Programs\Python\Python312\Lib\http\server.py", line 436, in handle
+    self.handle_one_request()
+  File "C:\Users\Ali\AppData\Local\Programs\Python\Python312\Lib\http\server.py", line 424, in handle_one_request
+    method()
+  File "D:\Development\Tools & Scripts\Friends C Projects\Kashmir_Green_Impact\kgi\server.py", line 100, in do_GET
+    self._send(500, json.dumps({"error": f"{type(e).__name__}: {e}"}))
+  File "D:\Development\Tools & Scripts\Friends C Projects\Kashmir_Green_Impact\kgi\server.py", line 66, in _send
+    self.end_headers()
+  File "C:\Users\Ali\AppData\Local\Programs\Python\Python312\Lib\http\server.py", line 538, in end_headers
+    self.flush_headers()
+  File "C:\Users\Ali\AppData\Local\Programs\Python\Python312\Lib\http\server.py", line 542, in flush_headers
+    self.wfile.write(b"".join(self._headers_buffer))
+  File "C:\Users\Ali\AppData\Local\Programs\Python\Python312\Lib\socketserver.py", line 840, in write
+    self._sock.sendall(b)
+ConnectionAbortedError: [WinError 10053] An established connection was aborted by the software in your host machine
+----------------------------------------
+----------------------------------------
+Exception occurred during processing of request from ('127.0.0.1', 54612)
+Traceback (most recent call last):
+  File "D:\Development\Tools & Scripts\Friends C Projects\Kashmir_Green_Impact\kgi\server.py", line 81, in do_GET
+    return self._send(200, json.dumps(run_scenario(q)))
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\Development\Tools & Scripts\Friends C Projects\Kashmir_Green_Impact\kgi\server.py", line 67, in _send
+    self.wfile.write(data)
+  File "C:\Users\Ali\AppData\Local\Programs\Python\Python312\Lib\socketserver.py", line 840, in write
+    self._sock.sendall(b)
+ConnectionAbortedError: [WinError 10053] An established connection was aborted by the software in your host machine
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "C:\Users\Ali\AppData\Local\Programs\Python\Python312\Lib\socketserver.py", line 692, in process_request_thread
+    self.finish_request(request, client_address)
+  File "C:\Users\Ali\AppData\Local\Programs\Python\Python312\Lib\socketserver.py", line 362, in finish_request
+    self.RequestHandlerClass(request, client_address, self)
+  File "C:\Users\Ali\AppData\Local\Programs\Python\Python312\Lib\socketserver.py", line 761, in __init__
+    self.handle()
+  File "C:\Users\Ali\AppData\Local\Programs\Python\Python312\Lib\http\server.py", line 436, in handle
+    self.handle_one_request()
+  File "C:\Users\Ali\AppData\Local\Programs\Python\Python312\Lib\http\server.py", line 424, in handle_one_request
+    method()
+  File "D:\Development\Tools & Scripts\Friends C Projects\Kashmir_Green_Impact\kgi\server.py", line 100, in do_GET
+    self._send(500, json.dumps({"error": f"{type(e).__name__}: {e}"}))
+  File "D:\Development\Tools & Scripts\Friends C Projects\Kashmir_Green_Impact\kgi\server.py", line 66, in _send
+    self.end_headers()
+  File "C:\Users\Ali\AppData\Local\Programs\Python\Python312\Lib\http\server.py", line 538, in end_headers
+    self.flush_headers()
+  File "C:\Users\Ali\AppData\Local\Programs\Python\Python312\Lib\http\server.py", line 542, in flush_headers
+    self.wfile.write(b"".join(self._headers_buffer))
+  File "C:\Users\Ali\AppData\Local\Programs\Python\Python312\Lib\socketserver.py", line 840, in write
+    self._sock.sendall(b)
+ConnectionAbortedError: [WinError 10053] An established connection was aborted by the software in your host machine
+----------------------------------------
+----------------------------------------
+Exception occurred during processing of request from ('127.0.0.1', 54213)
+Traceback (most recent call last):
+  File "D:\Development\Tools & Scripts\Friends C Projects\Kashmir_Green_Impact\kgi\server.py", line 81, in do_GET
+    return self._send(200, json.dumps(run_scenario(q)))
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\Development\Tools & Scripts\Friends C Projects\Kashmir_Green_Impact\kgi\server.py", line 67, in _send
+    self.wfile.write(data)
+  File "C:\Users\Ali\AppData\Local\Programs\Python\Python312\Lib\socketserver.py", line 840, in write
+    self._sock.sendall(b)
+ConnectionAbortedError: [WinError 10053] An established connection was aborted by the software in your host machine
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "C:\Users\Ali\AppData\Local\Programs\Python\Python312\Lib\socketserver.py", line 692, in process_request_thread
+    self.finish_request(request, client_address)
+  File "C:\Users\Ali\AppData\Local\Programs\Python\Python312\Lib\socketserver.py", line 362, in finish_request
+    self.RequestHandlerClass(request, client_address, self)
+  File "C:\Users\Ali\AppData\Local\Programs\Python\Python312\Lib\socketserver.py", line 761, in __init__
+    self.handle()
+  File "C:\Users\Ali\AppData\Local\Programs\Python\Python312\Lib\http\server.py", line 436, in handle
+    self.handle_one_request()
+  File "C:\Users\Ali\AppData\Local\Programs\Python\Python312\Lib\http\server.py", line 424, in handle_one_request
+    method()
+  File "D:\Development\Tools & Scripts\Friends C Projects\Kashmir_Green_Impact\kgi\server.py", line 100, in do_GET
+    self._send(500, json.dumps({"error": f"{type(e).__name__}: {e}"}))
+  File "D:\Development\Tools & Scripts\Friends C Projects\Kashmir_Green_Impact\kgi\server.py", line 66, in _send
+    self.end_headers()
+  File "C:\Users\Ali\AppData\Local\Programs\Python\Python312\Lib\http\server.py", line 538, in end_headers
+    self.flush_headers()
+  File "C:\Users\Ali\AppData\Local\Programs\Python\Python312\Lib\http\server.py", line 542, in flush_headers
+    self.wfile.write(b"".join(self._headers_buffer))
+  File "C:\Users\Ali\AppData\Local\Programs\Python\Python312\Lib\socketserver.py", line 840, in write
+    self._sock.sendall(b)
+ConnectionAbortedError: [WinError 10053] An established connection was aborted by the software in your host machine
+----------------------------------------
+----------------------------------------
+Exception occurred during processing of request from ('127.0.0.1', 51401)
+Traceback (most recent call last):
+  File "D:\Development\Tools & Scripts\Friends C Projects\Kashmir_Green_Impact\kgi\server.py", line 81, in do_GET
+    return self._send(200, json.dumps(run_scenario(q)))
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\Development\Tools & Scripts\Friends C Projects\Kashmir_Green_Impact\kgi\server.py", line 67, in _send
+    self.wfile.write(data)
+  File "C:\Users\Ali\AppData\Local\Programs\Python\Python312\Lib\socketserver.py", line 840, in write
+    self._sock.sendall(b)
+ConnectionAbortedError: [WinError 10053] An established connection was aborted by the software in your host machine
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "C:\Users\Ali\AppData\Local\Programs\Python\Python312\Lib\socketserver.py", line 692, in process_request_thread
+    self.finish_request(request, client_address)
+  File "C:\Users\Ali\AppData\Local\Programs\Python\Python312\Lib\socketserver.py", line 362, in finish_request
+    self.RequestHandlerClass(request, client_address, self)
+  File "C:\Users\Ali\AppData\Local\Programs\Python\Python312\Lib\socketserver.py", line 761, in __init__
+    self.handle()
+  File "C:\Users\Ali\AppData\Local\Programs\Python\Python312\Lib\http\server.py", line 436, in handle
+    self.handle_one_request()
+  File "C:\Users\Ali\AppData\Local\Programs\Python\Python312\Lib\http\server.py", line 424, in handle_one_request
+    method()
+  File "D:\Development\Tools & Scripts\Friends C Projects\Kashmir_Green_Impact\kgi\server.py", line 100, in do_GET
+    self._send(500, json.dumps({"error": f"{type(e).__name__}: {e}"}))
+  File "D:\Development\Tools & Scripts\Friends C Projects\Kashmir_Green_Impact\kgi\server.py", line 66, in _send
+    self.end_headers()
+  File "C:\Users\Ali\AppData\Local\Programs\Python\Python312\Lib\http\server.py", line 538, in end_headers
+    self.flush_headers()
+  File "C:\Users\Ali\AppData\Local\Programs\Python\Python312\Lib\http\server.py", line 542, in flush_headers
+    self.wfile.write(b"".join(self._headers_buffer))
+  File "C:\Users\Ali\AppData\Local\Programs\Python\Python312\Lib\socketserver.py", line 840, in write
+    self._sock.sendall(b)
+ConnectionAbortedError: [WinError 10053] An established connection was aborted by the software in your host machine
+----------------------------------------
+----------------------------------------
+Exception occurred during processing of request from ('127.0.0.1', 63376)
+Traceback (most recent call last):
+  File "D:\Development\Tools & Scripts\Friends C Projects\Kashmir_Green_Impact\kgi\server.py", line 81, in do_GET
+    return self._send(200, json.dumps(run_scenario(q)))
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\Development\Tools & Scripts\Friends C Projects\Kashmir_Green_Impact\kgi\server.py", line 67, in _send
+    self.wfile.write(data)
+  File "C:\Users\Ali\AppData\Local\Programs\Python\Python312\Lib\socketserver.py", line 840, in write
+    self._sock.sendall(b)
+ConnectionAbortedError: [WinError 10053] An established connection was aborted by the software in your host machine
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "C:\Users\Ali\AppData\Local\Programs\Python\Python312\Lib\socketserver.py", line 692, in process_request_thread
+    self.finish_request(request, client_address)
+  File "C:\Users\Ali\AppData\Local\Programs\Python\Python312\Lib\socketserver.py", line 362, in finish_request
+    self.RequestHandlerClass(request, client_address, self)
+  File "C:\Users\Ali\AppData\Local\Programs\Python\Python312\Lib\socketserver.py", line 761, in __init__
+    self.handle()
+  File "C:\Users\Ali\AppData\Local\Programs\Python\Python312\Lib\http\server.py", line 436, in handle
+    self.handle_one_request()
+  File "C:\Users\Ali\AppData\Local\Programs\Python\Python312\Lib\http\server.py", line 424, in handle_one_request
+    method()
+  File "D:\Development\Tools & Scripts\Friends C Projects\Kashmir_Green_Impact\kgi\server.py", line 100, in do_GET
+    self._send(500, json.dumps({"error": f"{type(e).__name__}: {e}"}))
+  File "D:\Development\Tools & Scripts\Friends C Projects\Kashmir_Green_Impact\kgi\server.py", line 66, in _send
+    self.end_headers()
+  File "C:\Users\Ali\AppData\Local\Programs\Python\Python312\Lib\http\server.py", line 538, in end_headers
+    self.flush_headers()
+  File "C:\Users\Ali\AppData\Local\Programs\Python\Python312\Lib\http\server.py", line 542, in flush_headers
+    self.wfile.write(b"".join(self._headers_buffer))
+  File "C:\Users\Ali\AppData\Local\Programs\Python\Python312\Lib\socketserver.py", line 840, in write
+    self._sock.sendall(b)
+ConnectionAbortedError: [WinError 10053] An established connection was aborted by the software in your host machine
+----------------------------------------
+----------------------------------------
+Exception occurred during processing of request from ('127.0.0.1', 59984)
+Traceback (most recent call last):
+  File "D:\Development\Tools & Scripts\Friends C Projects\Kashmir_Green_Impact\kgi\server.py", line 81, in do_GET
+    return self._send(200, json.dumps(run_scenario(q)))
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\Development\Tools & Scripts\Friends C Projects\Kashmir_Green_Impact\kgi\server.py", line 67, in _send
+    self.wfile.write(data)
+  File "C:\Users\Ali\AppData\Local\Programs\Python\Python312\Lib\socketserver.py", line 840, in write
+    self._sock.sendall(b)
+ConnectionAbortedError: [WinError 10053] An established connection was aborted by the software in your host machine
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "C:\Users\Ali\AppData\Local\Programs\Python\Python312\Lib\socketserver.py", line 692, in process_request_thread
+    self.finish_request(request, client_address)
+  File "C:\Users\Ali\AppData\Local\Programs\Python\Python312\Lib\socketserver.py", line 362, in finish_request
+    self.RequestHandlerClass(request, client_address, self)
+  File "C:\Users\Ali\AppData\Local\Programs\Python\Python312\Lib\socketserver.py", line 761, in __init__
+    self.handle()
+  File "C:\Users\Ali\AppData\Local\Programs\Python\Python312\Lib\http\server.py", line 436, in handle
+    self.handle_one_request()
+  File "C:\Users\Ali\AppData\Local\Programs\Python\Python312\Lib\http\server.py", line 424, in handle_one_request
+    method()
+  File "D:\Development\Tools & Scripts\Friends C Projects\Kashmir_Green_Impact\kgi\server.py", line 100, in do_GET
+    self._send(500, json.dumps({"error": f"{type(e).__name__}: {e}"}))
+  File "D:\Development\Tools & Scripts\Friends C Projects\Kashmir_Green_Impact\kgi\server.py", line 66, in _send
+    self.end_headers()
+  File "C:\Users\Ali\AppData\Local\Programs\Python\Python312\Lib\http\server.py", line 538, in end_headers
+    self.flush_headers()
+  File "C:\Users\Ali\AppData\Local\Programs\Python\Python312\Lib\http\server.py", line 542, in flush_headers
+    self.wfile.write(b"".join(self._headers_buffer))
+  File "C:\Users\Ali\AppData\Local\Programs\Python\Python312\Lib\socketserver.py", line 840, in write
+    self._sock.sendall(b)
+ConnectionAbortedError: [WinError 10053] An established connection was aborted by the software in your host machine
+----------------------------------------
+----------------------------------------
+Exception occurred during processing of request from ('127.0.0.1', 58226)
+Traceback (most recent call last):
+  File "D:\Development\Tools & Scripts\Friends C Projects\Kashmir_Green_Impact\kgi\server.py", line 79, in do_GET
+    return self._send(200, json.dumps({"site": site, "warning": warn}))
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\Development\Tools & Scripts\Friends C Projects\Kashmir_Green_Impact\kgi\server.py", line 67, in _send
+    self.wfile.write(data)
+  File "C:\Users\Ali\AppData\Local\Programs\Python\Python312\Lib\socketserver.py", line 840, in write
+    self._sock.sendall(b)
+ConnectionAbortedError: [WinError 10053] An established connection was aborted by the software in your host machine
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "C:\Users\Ali\AppData\Local\Programs\Python\Python312\Lib\socketserver.py", line 692, in process_request_thread
+    self.finish_request(request, client_address)
+  File "C:\Users\Ali\AppData\Local\Programs\Python\Python312\Lib\socketserver.py", line 362, in finish_request
+    self.RequestHandlerClass(request, client_address, self)
+  File "C:\Users\Ali\AppData\Local\Programs\Python\Python312\Lib\socketserver.py", line 761, in __init__
+    self.handle()
+  File "C:\Users\Ali\AppData\Local\Programs\Python\Python312\Lib\http\server.py", line 436, in handle
+    self.handle_one_request()
+  File "C:\Users\Ali\AppData\Local\Programs\Python\Python312\Lib\http\server.py", line 424, in handle_one_request
+    method()
+  File "D:\Development\Tools & Scripts\Friends C Projects\Kashmir_Green_Impact\kgi\server.py", line 100, in do_GET
+    self._send(500, json.dumps({"error": f"{type(e).__name__}: {e}"}))
+  File "D:\Development\Tools & Scripts\Friends C Projects\Kashmir_Green_Impact\kgi\server.py", line 66, in _send
+    self.end_headers()
+  File "C:\Users\Ali\AppData\Local\Programs\Python\Python312\Lib\http\server.py", line 538, in end_headers
+    self.flush_headers()
+  File "C:\Users\Ali\AppData\Local\Programs\Python\Python312\Lib\http\server.py", line 542, in flush_headers
+    self.wfile.write(b"".join(self._headers_buffer))
+  File "C:\Users\Ali\AppData\Local\Programs\Python\Python312\Lib\socketserver.py", line 840, in write
+    self._sock.sendall(b)
+ConnectionAbortedError: [WinError 10053] An established connection was aborted by the software in your host machine
+----------------------------------------
+----------------------------------------
+Exception occurred during processing of request from ('127.0.0.1', 55763)
+Traceback (most recent call last):
+  File "D:\Development\Tools & Scripts\Friends C Projects\Kashmir_Green_Impact\kgi\server.py", line 81, in do_GET
+    return self._send(200, json.dumps(run_scenario(q)))
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\Development\Tools & Scripts\Friends C Projects\Kashmir_Green_Impact\kgi\server.py", line 67, in _send
+    self.wfile.write(data)
+  File "C:\Users\Ali\AppData\Local\Programs\Python\Python312\Lib\socketserver.py", line 840, in write
+    self._sock.sendall(b)
+ConnectionAbortedError: [WinError 10053] An established connection was aborted by the software in your host machine
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "C:\Users\Ali\AppData\Local\Programs\Python\Python312\Lib\socketserver.py", line 692, in process_request_thread
+    self.finish_request(request, client_address)
+  File "C:\Users\Ali\AppData\Local\Programs\Python\Python312\Lib\socketserver.py", line 362, in finish_request
+    self.RequestHandlerClass(request, client_address, self)
+  File "C:\Users\Ali\AppData\Local\Programs\Python\Python312\Lib\socketserver.py", line 761, in __init__
+    self.handle()
+  File "C:\Users\Ali\AppData\Local\Programs\Python\Python312\Lib\http\server.py", line 436, in handle
+    self.handle_one_request()
+  File "C:\Users\Ali\AppData\Local\Programs\Python\Python312\Lib\http\server.py", line 424, in handle_one_request
+    method()
+  File "D:\Development\Tools & Scripts\Friends C Projects\Kashmir_Green_Impact\kgi\server.py", line 100, in do_GET
+    self._send(500, json.dumps({"error": f"{type(e).__name__}: {e}"}))
+  File "D:\Development\Tools & Scripts\Friends C Projects\Kashmir_Green_Impact\kgi\server.py", line 66, in _send
+    self.end_headers()
+  File "C:\Users\Ali\AppData\Local\Programs\Python\Python312\Lib\http\server.py", line 538, in end_headers
+    self.flush_headers()
+  File "C:\Users\Ali\AppData\Local\Programs\Python\Python312\Lib\http\server.py", line 542, in flush_headers
+    self.wfile.write(b"".join(self._headers_buffer))
+  File "C:\Users\Ali\AppData\Local\Programs\Python\Python312\Lib\socketserver.py", line 840, in write
+    self._sock.sendall(b)
+ConnectionAbortedError: [WinError 10053] An established connection was aborted by the software in your host machine
+----------------------------------------
+----------------------------------------
+Exception occurred during processing of request from ('127.0.0.1', 63379)
+Traceback (most recent call last):
+  File "D:\Development\Tools & Scripts\Friends C Projects\Kashmir_Green_Impact\kgi\server.py", line 81, in do_GET
+    return self._send(200, json.dumps(run_scenario(q)))
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\Development\Tools & Scripts\Friends C Projects\Kashmir_Green_Impact\kgi\server.py", line 67, in _send
+    self.wfile.write(data)
+  File "C:\Users\Ali\AppData\Local\Programs\Python\Python312\Lib\socketserver.py", line 840, in write
+    self._sock.sendall(b)
+ConnectionAbortedError: [WinError 10053] An established connection was aborted by the software in your host machine
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "C:\Users\Ali\AppData\Local\Programs\Python\Python312\Lib\socketserver.py", line 692, in process_request_thread
+    self.finish_request(request, client_address)
+  File "C:\Users\Ali\AppData\Local\Programs\Python\Python312\Lib\socketserver.py", line 362, in finish_request
+    self.RequestHandlerClass(request, client_address, self)
+  File "C:\Users\Ali\AppData\Local\Programs\Python\Python312\Lib\socketserver.py", line 761, in __init__
+    self.handle()
+  File "C:\Users\Ali\AppData\Local\Programs\Python\Python312\Lib\http\server.py", line 436, in handle
+    self.handle_one_request()
+  File "C:\Users\Ali\AppData\Local\Programs\Python\Python312\Lib\http\server.py", line 424, in handle_one_request
+    method()
+  File "D:\Development\Tools & Scripts\Friends C Projects\Kashmir_Green_Impact\kgi\server.py", line 100, in do_GET
+    self._send(500, json.dumps({"error": f"{type(e).__name__}: {e}"}))
+  File "D:\Development\Tools & Scripts\Friends C Projects\Kashmir_Green_Impact\kgi\server.py", line 66, in _send
+    self.end_headers()
+  File "C:\Users\Ali\AppData\Local\Programs\Python\Python312\Lib\http\server.py", line 538, in end_headers
+    self.flush_headers()
+  File "C:\Users\Ali\AppData\Local\Programs\Python\Python312\Lib\http\server.py", line 542, in flush_headers
+    self.wfile.write(b"".join(self._headers_buffer))
+  File "C:\Users\Ali\AppData\Local\Programs\Python\Python312\Lib\socketserver.py", line 840, in write
+    self._sock.sendall(b)
+ConnectionAbortedError: [WinError 10053] An established connection was aborted by the software in your host machine
+----------------------------------------

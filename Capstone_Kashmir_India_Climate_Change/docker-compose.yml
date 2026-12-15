@@ -1,0 +1,7 @@
+services:
+  climatewatch:
+    build: .
+    container_name: climatewatch-kashmir
+    ports:
+      - "8085:80"
+    restart: unless-stopped

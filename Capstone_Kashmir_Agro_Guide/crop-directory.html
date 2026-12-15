@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Kashmir Crop Guide | KashAgri</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.2/css/all.min.css">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <nav class="navbar navbar-expand-lg navbar-kashagri sticky-top">
+    <div class="container">
+      <a class="navbar-brand navbar-brand-badge" href="index.html">
+        <div class="brand-icon"><i class="fa-solid fa-seedling"></i></div>
+        <div>
+          <div class="brand-title">KashAgri</div>
+          <div class="brand-subtitle">Kashmir Farming Guide</div>
+        </div>
+      </a>
+      <button class="navbar-toggler border-0 shadow-none" type="button" data-bs-toggle="collapse" data-bs-target="#navbarMain">
+        <i class="fa-solid fa-bars text-dark fs-4"></i>
+      </button>
+      <div class="collapse navbar-collapse" id="navbarMain">
+        <ul class="navbar-nav ms-auto mb-2 mb-lg-0 align-items-lg-center">
+          <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
+          <li class="nav-item"><a class="nav-link" href="soil-matcher.html">Land Matcher</a></li>
+          <li class="nav-item"><a class="nav-link" href="climate-seasons.html">Seasons</a></li>
+          <li class="nav-item"><a class="nav-link active" href="crop-directory.html">Crops</a></li>
+          <li class="nav-item"><a class="nav-link" href="crop-doctor.html">Diseases & Sprays</a></li>
+          <li class="nav-item"><a class="nav-link" href="calculator.html">Calculator</a></li>
+          <li class="nav-item"><a class="nav-link" href="helpline.html">Help Centers</a></li>
+          <li class="nav-item"><a class="nav-link" href="about.html">About</a></li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <header class="page-hero-banner">
+    <div class="container">
+      <div class="row">
+        <div class="col-lg-8">
+          <h1 class="mb-2">Kashmir Crop Guide</h1>
+          <p class="lead mb-0">
+            Simple information on Kashmir's 9 main crops. See what soil each crop needs, when to plant, and when to pick.
+          </p>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <main class="container mb-5">
+    <div class="card border-0 shadow-sm rounded-4 p-3 mb-4 bg-white">
+      <div class="row g-3 align-items-center">
+        <div class="col-md-5">
+          <div class="input-group">
+            <span class="input-group-text bg-light border-end-0"><i class="fa-solid fa-magnifying-glass text-muted"></i></span>
+            <input type="text" id="crop-search-input" class="form-control border-start-0" placeholder="Search crop e.g. Apple, Saffron, Rice, Haakh...">
+          </div>
+        </div>
+        <div class="col-md-7 text-md-end">
+          <div class="btn-group flex-wrap" role="group">
+            <button type="button" class="btn btn-success crop-filter-btn active" data-filter="all">All</button>
+            <button type="button" class="btn btn-outline-success crop-filter-btn" data-filter="fruit">Fruits</button>
+            <button type="button" class="btn btn-outline-success crop-filter-btn" data-filter="cash">Cash Crops</button>
+            <button type="button" class="btn btn-outline-success crop-filter-btn" data-filter="grain">Grains & Oil</button>
+            <button type="button" class="btn btn-outline-success crop-filter-btn" data-filter="vegetable">Vegetables</button>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div id="crop-directory-grid" class="row"></div>
+  </main>
+
+  <div class="modal fade" id="cropDetailModal" tabindex="-1" aria-labelledby="cropModalLabel" aria-hidden="true">
+    <div class="modal-dialog modal-lg modal-dialog-centered">
+      <div class="modal-content border-0 shadow-lg">
+        <div class="modal-header bg-white border-bottom">
+          <h5 class="modal-title fw-bold text-dark" id="cropModalLabel">Crop Details</h5>
+          <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+        </div>
+        <div class="modal-body p-4" id="cropModalBody"></div>
+        <div class="modal-footer bg-light">
+          <button type="button" class="btn btn-secondary btn-sm" data-bs-dismiss="modal">Close</button>
+          <a href="calculator.html" class="btn btn-success btn-sm">Open Calculator</a>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <footer class="footer-kashagri">
+    <div class="container text-center">
+      <p class="small text-white-50 mb-0">KashAgri &mdash; 3rd Semester Capstone Project</p>
+    </div>
+  </footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="js/data.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>

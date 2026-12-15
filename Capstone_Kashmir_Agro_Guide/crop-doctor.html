@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Diseases & Apple Spray Guide | KashAgri</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.2/css/all.min.css">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <nav class="navbar navbar-expand-lg navbar-kashagri sticky-top">
+    <div class="container">
+      <a class="navbar-brand navbar-brand-badge" href="index.html">
+        <div class="brand-icon"><i class="fa-solid fa-seedling"></i></div>
+        <div>
+          <div class="brand-title">KashAgri</div>
+          <div class="brand-subtitle">Kashmir Farming Guide</div>
+        </div>
+      </a>
+      <button class="navbar-toggler border-0 shadow-none" type="button" data-bs-toggle="collapse" data-bs-target="#navbarMain">
+        <i class="fa-solid fa-bars text-dark fs-4"></i>
+      </button>
+      <div class="collapse navbar-collapse" id="navbarMain">
+        <ul class="navbar-nav ms-auto mb-2 mb-lg-0 align-items-lg-center">
+          <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
+          <li class="nav-item"><a class="nav-link" href="soil-matcher.html">Land Matcher</a></li>
+          <li class="nav-item"><a class="nav-link" href="climate-seasons.html">Seasons</a></li>
+          <li class="nav-item"><a class="nav-link" href="crop-directory.html">Crops</a></li>
+          <li class="nav-item"><a class="nav-link active" href="crop-doctor.html">Diseases & Sprays</a></li>
+          <li class="nav-item"><a class="nav-link" href="calculator.html">Calculator</a></li>
+          <li class="nav-item"><a class="nav-link" href="helpline.html">Help Centers</a></li>
+          <li class="nav-item"><a class="nav-link" href="about.html">About</a></li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <header class="page-hero-banner">
+    <div class="container">
+      <div class="row align-items-center g-4">
+        <div class="col-lg-8">
+          <h1 class="mb-2">Crop Diseases & Spray Guide</h1>
+          <p class="lead mb-0">
+            Learn how to spot common Kashmir plant diseases early and see simple ways to stop them, plus a 7-step Apple Spray Chart.
+          </p>
+        </div>
+        <div class="col-lg-4 d-none d-lg-block">
+          <div class="rounded-4 overflow-hidden shadow-sm border bg-white">
+            <img src="images/crop-apple.jpg" alt="Healthy Kashmiri apples" class="w-100" style="height: 160px; object-fit: cover;">
+          </div>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <main class="container mb-5">
+    <div class="alert alert-danger border-start border-4 border-danger p-3 mb-4 rounded-3 shadow-sm bg-white">
+      <div class="d-flex align-items-center">
+        <i class="fa-solid fa-triangle-exclamation fa-2x text-danger me-3"></i>
+        <div>
+          <h6 class="fw-bold mb-1 text-danger">IMPORTANT RULE FOR APPLE FARMERS:</h6>
+          <span class="small text-dark">
+            <strong>NEVER spray bug-killers when apple flowers are open!</strong> It kills honeybees. Without bees, flowers fall off and apples will not grow.
+          </span>
+        </div>
+      </div>
+    </div>
+
+    <div class="d-flex justify-content-center gap-2 mb-4 flex-wrap">
+      <a href="#disease-diagnostic-section" class="btn btn-outline-secondary fw-semibold">Check Disease Signs</a>
+      <a href="#apple-spray-section" class="btn btn-agro-primary fw-semibold">7-Step Apple Spray Chart</a>
+    </div>
+
+    <section id="disease-diagnostic-section" class="mb-5">
+      <div class="card border-0 shadow-sm rounded-4 p-4 bg-white mb-4">
+        <h4 class="fw-bold text-dark mb-3">Find Disease by Sign or Crop</h4>
+        <div class="row g-3">
+          <div class="col-md-6">
+            <label for="disease-search-input" class="form-label small fw-bold">Type What You See:</label>
+            <input type="text" id="disease-search-input" class="form-control" placeholder="e.g. black spots, white cotton, rot, burnt...">
+          </div>
+          <div class="col-md-6">
+            <label for="disease-crop-filter" class="form-label small fw-bold">Pick Your Crop:</label>
+            <select id="disease-crop-filter" class="form-select">
+              <option value="all">All Crops</option>
+              <option value="apple">Apple (Tsoonth)</option>
+              <option value="saffron">Saffron (Kong)</option>
+              <option value="paddy">Rice / Paddy (Shali)</option>
+              <option value="walnut">Walnut (Doon)</option>
+            </select>
+          </div>
+        </div>
+      </div>
+
+      <div id="disease-directory-container" class="row"></div>
+    </section>
+
+    <section id="apple-spray-section" class="mt-5">
+      <div class="card border-0 shadow-sm rounded-4 overflow-hidden bg-white">
+        <div class="card-header bg-white p-4 border-bottom d-flex justify-content-between align-items-center flex-wrap gap-2">
+          <div>
+            <h4 class="fw-bold mb-0 text-dark">7-Step Apple Spray Calendar</h4>
+            <span class="small text-muted">Standard spray timing from late winter to fruit picking</span>
+          </div>
+          <button class="btn btn-outline-secondary btn-sm" onclick="window.print()">
+            <i class="fa-solid fa-print me-1"></i> Print Chart
+          </button>
+        </div>
+
+        <div class="card-body p-0">
+          <div class="table-responsive">
+            <table class="table table-hover mb-0 custom-table">
+              <thead>
+                <tr>
+                  <th>Tree Stage</th>
+                  <th>When to Spray</th>
+                  <th>What It Stops</th>
+                  <th>Medicine (per 100L Water)</th>
+                  <th>Safety Rule</th>
+                </tr>
+              </thead>
+              <tbody id="spray-schedule-table-body"></tbody>
+            </table>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer-kashagri">
+    <div class="container text-center">
+      <p class="small text-white-50 mb-0">KashAgri &mdash; 3rd Semester Capstone Project</p>
+    </div>
+  </footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="js/data.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>

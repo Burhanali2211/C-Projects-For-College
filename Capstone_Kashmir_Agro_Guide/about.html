@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>About This Project | KashAgri</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.2/css/all.min.css">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <nav class="navbar navbar-expand-lg navbar-kashagri sticky-top">
+    <div class="container">
+      <a class="navbar-brand navbar-brand-badge" href="index.html">
+        <div class="brand-icon"><i class="fa-solid fa-seedling"></i></div>
+        <div>
+          <div class="brand-title">KashAgri</div>
+          <div class="brand-subtitle">Kashmir Farming Guide</div>
+        </div>
+      </a>
+      <button class="navbar-toggler border-0 shadow-none" type="button" data-bs-toggle="collapse" data-bs-target="#navbarMain">
+        <i class="fa-solid fa-bars text-dark fs-4"></i>
+      </button>
+      <div class="collapse navbar-collapse" id="navbarMain">
+        <ul class="navbar-nav ms-auto mb-2 mb-lg-0 align-items-lg-center">
+          <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
+          <li class="nav-item"><a class="nav-link" href="soil-matcher.html">Land Matcher</a></li>
+          <li class="nav-item"><a class="nav-link" href="climate-seasons.html">Seasons</a></li>
+          <li class="nav-item"><a class="nav-link" href="crop-directory.html">Crops</a></li>
+          <li class="nav-item"><a class="nav-link" href="crop-doctor.html">Diseases & Sprays</a></li>
+          <li class="nav-item"><a class="nav-link" href="calculator.html">Calculator</a></li>
+          <li class="nav-item"><a class="nav-link" href="helpline.html">Help Centers</a></li>
+          <li class="nav-item"><a class="nav-link active" href="about.html">About</a></li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <header class="page-hero-banner">
+    <div class="container">
+      <div class="row">
+        <div class="col-lg-8">
+          <h1 class="mb-2">About KashAgri</h1>
+          <p class="lead mb-0">
+            Simple summary of our 3rd Semester Capstone Project (100 Marks) &mdash; what problem it solves and how it works.
+          </p>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <main class="container mb-5">
+    <div class="card border-0 shadow-sm rounded-4 mb-4 p-4 bg-white">
+      <h4 class="fw-bold text-dark mb-2">What Problem Does This Website Solve?</h4>
+      <p class="text-secondary small mb-2">
+        In Kashmir, many people plant crops without checking if their soil fits them. For example, planting Saffron or Almonds in wet <em>Gurti</em> clay makes the bulbs and roots rot. Planting Rice on high dry <em>Wudar</em> land fails because water drains away fast.
+      </p>
+      <p class="text-secondary small mb-0">
+        Also, outside websites use hard terms like "Kharif" and "Rabi" and measure land in Hectares. KashAgri uses plain English, Kashmir's 6 local seasons, and local units (<strong>Kanals and Marlas</strong>).
+      </p>
+    </div>
+
+    <div class="card border-0 shadow-sm rounded-4 mb-4 overflow-hidden bg-white">
+      <div class="card-header bg-white p-3 border-bottom">
+        <h4 class="mb-0 fw-bold text-dark">Pages Inside This Project</h4>
+      </div>
+      <div class="card-body p-0">
+        <div class="table-responsive">
+          <table class="table table-hover mb-0 custom-table">
+            <thead>
+              <tr>
+                <th>Page</th>
+                <th>What It Does</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr><td class="fw-bold">1. Home (`index.html`)</td><td>Shows today's Kashmir season, quick tool links, crop photos, and a 10-district selector.</td></tr>
+              <tr><td class="fw-bold">2. Land Matcher (`soil-matcher.html`)</td><td>User picks their soil type (Wudar, Gurti, Bahil, Sekot, Surzamin, Dandoor) and sees what grows well vs. what to avoid.</td></tr>
+              <tr><td class="fw-bold">3. Seasons (`climate-seasons.html`)</td><td>Explains Kashmir's 6 local seasons, why trees need winter cold, and gives a 12-month chart.</td></tr>
+              <tr><td class="fw-bold">4. Crops (`crop-directory.html`)</td><td>Searchable cards with photos for 9 Kashmir crops (Apple, Saffron, Walnut, Almond, Rice, Mustard, Cherry, Haakh, Nadru).</td></tr>
+              <tr><td class="fw-bold">5. Diseases & Sprays (`crop-doctor.html`)</td><td>Simple signs and fixes for common diseases plus a 7-step Apple Spray Chart.</td></tr>
+              <tr><td class="fw-bold">6. Calculator (`calculator.html`)</td><td>Converts Kanals, Marlas, and Acres and calculates kg and bags of Urea, DAP, Potash, and cow dung.</td></tr>
+              <tr><td class="fw-bold">7. Help Centers (`helpline.html`)</td><td>Lists district KVK centers across Kashmir and 4 steps to take a soil sample.</td></tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </div>
+
+    <div class="row g-4">
+      <div class="col-md-6">
+        <div class="card h-100 border-0 shadow-sm p-4 bg-white rounded-4">
+          <h5 class="fw-bold text-dark mb-2">Technology Used</h5>
+          <ul class="small text-secondary ps-3 mb-0">
+            <li><strong>HTML5 & Bootstrap 5:</strong> Clean layout that works on phones, tablets, and laptops.</li>
+            <li><strong>CSS3 (`css/style.css`):</strong> Clean Plus Jakarta Sans font and earthy colors.</li>
+            <li><strong>JavaScript (`js/data.js`, `js/main.js`):</strong> Powers search, land matching, and Kanal math.</li>
+            <li><strong>Hosting:</strong> Ready to upload to any VPS (Nginx/Apache) or run directly in a browser.</li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="col-md-6">
+        <div class="card h-100 border-0 shadow-sm p-4 bg-white rounded-4">
+          <h5 class="fw-bold text-dark mb-2">Calculator Formula</h5>
+          <div class="p-3 bg-light rounded-3 font-monospace small border">
+            <div>1 Kanal = 20 Marlas = 5,440 Sq. Ft</div>
+            <div>1 Acre = 8 Kanals</div>
+            <div class="mt-2"><strong>Example (Apples per Kanal):</strong></div>
+            <div>Urea = Kanals &times; 10.5 kg (45kg bags)</div>
+            <div>DAP = Kanals &times; 15.0 kg (50kg bags)</div>
+            <div>Potash = Kanals &times; 11.2 kg (50kg bags)</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </main>
+
+  <footer class="footer-kashagri">
+    <div class="container text-center">
+      <p class="small text-white-50 mb-0">KashAgri &mdash; 3rd Semester Capstone Project</p>
+    </div>
+  </footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="js/data.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>

@@ -112,8 +112,7 @@ float balance = 5000.00;
 - **How it works step-by-step**:
   1. Initializes `int attempts = 3;`.
   2. Runs a `while (attempts > 0)` loop.
-  3. Uses `if (scanf("%d", &enteredPin) != 1)` to verify that the user typed an integer.
-     - If the user types letters (e.g., `abc`), `while (getchar() != '\n');` cleans the input buffer and prompts again without reducing attempt count.
+  3. Prompts the user to enter their 4-digit PIN using `scanf("%d", &enteredPin)`.
   4. Checks `if (enteredPin == pin)`:
      - If true, prints success and returns `1`.
   5. If wrong, decrements `attempts--` and prints remaining attempts.
@@ -204,23 +203,23 @@ float balance = 5000.00;
 
 ---
 
-## 5. Complex & Tricky Concepts Explained
+## 5. Core Programming Concepts Explained
 
-### A. What is `while (getchar() != '\n');` and why is it essential?
-- In C, `scanf` reads formatted data from the keyboard buffer (`stdin`).
-- If `scanf("%d", &choice)` expects a number, but the user inputs `'A'`, `scanf` fails to read it and leaves `'A'` sitting in the buffer.
-- On the next loop cycle, `scanf` immediately tries to read the same `'A'` again, fails again, and creates an **infinite loop of error messages**.
-- `while (getchar() != '\n');` reads and throws away every leftover character in the buffer until it encounters the Enter key (`\n`), cleanly resetting the input stream.
+### A. How does PIN Verification work with attempts?
+- We set `attempts = 3`.
+- A `while (attempts > 0)` loop gives the user 3 chances to enter the correct PIN.
+- If `enteredPin == pin`, it immediately returns `1` (true) and exits the loop.
+- If incorrect, `attempts--` counts down. Once `attempts` hits `0`, the card is locked and `0` (false) is returned.
 
 ### B. Why `do-while` instead of `while` in `main()`?
 - A standard `while (condition)` checks the condition **before** running the body.
 - A `do-while` loop executes the body **first**, then checks the condition at the end.
-- In any interactive menu system, you **always** want the menu to display at least once. Therefore, `do-while` is the industry-standard choice.
+- In any interactive menu system, you **always** want the menu to display at least once before checking if user wants to exit (`choice != 6`).
 
-### C. Return value of `scanf()`
-- `scanf` does not return the entered number! It returns the **number of successfully assigned input items**.
-- `scanf("%d", &enteredPin)` returns `1` if a valid integer was read, and `0` if non-numeric characters were entered.
-- Testing `if (scanf(...) != 1)` allows bulletproof validation against illegal input.
+### C. Input Validation for Deposit and Withdrawal
+- In `depositMoney()`, we check `if (amount <= 0)` to prevent adding zero or negative amounts.
+- In `withdrawMoney()`, we check `if (amount <= 0)` and `else if (amount > balance)` to prevent overdrafts.
+- This ensures account data stays valid and protected without altering balances on invalid requests.
 
 ### D. Why `float` with `%.2f`?
 - Bank balances have dollars/rupees and cents/paise (e.g., `$5000.50`).
@@ -348,32 +347,32 @@ Teachers frequently alter student code during live presentations to test if the 
 
 ---
 
-### 🪤 Trap 9: Removing the Buffer Clearer
-- **Teacher's change (Line 21 or Line 148)**:
+### 🪤 Trap 9: Forgetting `break;` in `switch-case`
+- **Teacher's change**:
   ```c
-  // Teacher comments out:
-  // while (getchar() != '\n');
+  // Teacher deletes 'break;' after case 1:
+  case 1:
+      checkBalance();
+      // missing break!
+  case 2:
+      depositMoney();
+      break;
   ```
-- **What happens**: When you enter a letter like `'x'` at the menu prompt, the terminal enters an infinite loop printing `Invalid choice!` millions of times.
-- **How to fix it**: Restore `while (getchar() != '\n');`.
+- **What happens**: Fall-through! If you choose Option 1, it checks the balance AND immediately prompts for a deposit.
+- **How to fix it**: Add `break;` after every case statement.
 
 ---
 
 ### 🪤 Trap 10: Inverting the Login Check in `main()`
-- **Teacher's change (Line 129)**:
+- **Teacher's change**:
   ```c
   // CHANGED TO:
-  if (verifyPin()) {
+  if (verifyPin() == 1) {
       return 0;
   }
   ```
 - **What happens**: If you enter the CORRECT pin, the program immediately exits! If you fail 3 times, it lets you into the bank!
-- **How to fix it**: Put back the logical NOT operator `!`:
-  ```c
-  if (!verifyPin()) {
-      return 0;
-  }
-  ```
+- **How to fix it**: Change back to `if (verifyPin() == 0) { return 0; }`.
 
 ---
 
@@ -417,8 +416,8 @@ Follow this exact speaking outline during your viva or presentation:
 ### Q2: What would happen if a user deposits a negative number?
 > **Answer**: *"We explicitly guard against this in `depositMoney()` using `if (amount <= 0)`. If a user attempts to deposit negative money, the transaction is rejected immediately so that a deposit cannot be used as a backdoor withdrawal."*
 
-### Q3: How do you handle invalid character inputs like letters?
-> **Answer**: *"We check the return value of `scanf()`. In C, `scanf` returns the count of successful conversions. If `scanf("%d", &choice) != 1`, we detect that non-numeric data was entered. We then call `while (getchar() != '\n');` to flush the input buffer, preventing infinite loops."*
+### Q3: How do you handle invalid transaction values like negative numbers or overdrafts?
+> **Answer**: *"We use conditional checks before updating the balance. In `depositMoney()`, `if (amount <= 0)` rejects negative or zero amounts. In `withdrawMoney()`, `else if (amount > balance)` checks that the user has sufficient funds before subtracting money."*
 
 ### Q4: Why is `balance` declared as `float` instead of `double` or `int`?
 > **Answer**: *"An `int` cannot store fractional cents. `float` provides 32-bit single-precision floating-point arithmetic with 6–7 decimal digits of precision, which is suitable for standard monetary amounts in this simulation. For commercial enterprise banking where rounding errors cannot exist, we would use fixed-point arithmetic or 64-bit integer cents."*

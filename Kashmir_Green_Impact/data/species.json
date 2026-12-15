@@ -1,0 +1,22 @@
+{
+  "_readme": "Tree parameter library. Values are literature-informed approximations (forestry yield tables, orchard practice, wood-density databases) intended for scenario analysis; every number can be edited. See docs/METHODOLOGY.md and data/SOURCES.md.",
+  "global": {
+    "carbon_fraction": 0.47,
+    "co2_per_c": 3.667,
+    "root_to_shoot": 0.24,
+    "car_tco2_per_year": 4.6,
+    "note": "carbon_fraction = IPCC 2006 Guidelines Vol.4 default for woody biomass; root_to_shoot = IPCC default for temperate/subtropical forest; 44/12 = molar mass ratio CO2/C; car = US EPA average passenger vehicle."
+  },
+  "species": {
+    "Deodar":     {"scientific": "Cedrus deodara", "kind": "evergreen", "use": "Timber / watershed forest", "elev_min": 1200, "elev_max": 3000, "t_opt": 14, "t_tol": 5.5, "agb_max_kg": 1800, "growth_k": 0.045, "canopy_radius_m": 6.0, "max_per_ha": 1100, "cooling_factor": 1.00, "years_to_maturity": 60},
+    "Blue Pine":  {"scientific": "Pinus wallichiana", "kind": "evergreen", "use": "Timber / slope stabilisation", "elev_min": 1800, "elev_max": 3300, "t_opt": 12, "t_tol": 5.5, "agb_max_kg": 1500, "growth_k": 0.05, "canopy_radius_m": 5.0, "max_per_ha": 1100, "cooling_factor": 0.95, "years_to_maturity": 55},
+    "Fir":        {"scientific": "Abies pindrow", "kind": "evergreen", "use": "High-altitude forest", "elev_min": 2100, "elev_max": 3300, "t_opt": 10, "t_tol": 4.5, "agb_max_kg": 1600, "growth_k": 0.04, "canopy_radius_m": 4.0, "max_per_ha": 1100, "cooling_factor": 0.95, "years_to_maturity": 70},
+    "Himalayan Birch": {"scientific": "Betula utilis", "kind": "deciduous", "use": "Treeline restoration", "elev_min": 2800, "elev_max": 3800, "t_opt": 8, "t_tol": 4.0, "agb_max_kg": 400, "growth_k": 0.04, "canopy_radius_m": 3.0, "max_per_ha": 900, "cooling_factor": 0.8, "years_to_maturity": 60},
+    "Walnut":     {"scientific": "Juglans regia", "kind": "deciduous", "use": "Nut orchard / agroforestry", "elev_min": 1200, "elev_max": 2400, "t_opt": 17, "t_tol": 5.5, "agb_max_kg": 1200, "growth_k": 0.04, "canopy_radius_m": 7.0, "max_per_ha": 150, "cooling_factor": 1.10, "years_to_maturity": 50},
+    "Chinar":     {"scientific": "Platanus orientalis", "kind": "deciduous", "use": "Heritage / shade tree", "elev_min": 1200, "elev_max": 2200, "t_opt": 17, "t_tol": 5.5, "agb_max_kg": 3000, "growth_k": 0.03, "canopy_radius_m": 10.0, "max_per_ha": 100, "cooling_factor": 1.20, "years_to_maturity": 80},
+    "Willow":     {"scientific": "Salix alba", "kind": "deciduous", "use": "Riverbank / cricket-bat / wetland", "elev_min": 1200, "elev_max": 2500, "t_opt": 18, "t_tol": 6.0, "agb_max_kg": 600, "growth_k": 0.12, "canopy_radius_m": 5.0, "max_per_ha": 1100, "cooling_factor": 1.10, "years_to_maturity": 25},
+    "Poplar":     {"scientific": "Populus deltoides / nigra", "kind": "deciduous", "use": "Fast-growing farm forestry", "elev_min": 1200, "elev_max": 2200, "t_opt": 18, "t_tol": 6.0, "agb_max_kg": 500, "growth_k": 0.18, "canopy_radius_m": 4.0, "max_per_ha": 1100, "cooling_factor": 1.00, "years_to_maturity": 15},
+    "Apple":      {"scientific": "Malus domestica", "kind": "deciduous", "use": "Orchard (main Kashmir cash crop)", "elev_min": 1500, "elev_max": 2500, "t_opt": 16, "t_tol": 5.0, "agb_max_kg": 150, "growth_k": 0.15, "canopy_radius_m": 3.0, "max_per_ha": 1100, "cooling_factor": 0.85, "years_to_maturity": 20},
+    "Almond":     {"scientific": "Prunus dulcis", "kind": "deciduous", "use": "Orchard", "elev_min": 1500, "elev_max": 2100, "t_opt": 17, "t_tol": 5.0, "agb_max_kg": 120, "growth_k": 0.15, "canopy_radius_m": 2.5, "max_per_ha": 500, "cooling_factor": 0.8, "years_to_maturity": 20}
+  }
+}

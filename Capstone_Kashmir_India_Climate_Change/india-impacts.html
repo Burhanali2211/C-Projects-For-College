@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>India Climate Impacts | ClimateWatch</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.2/css/all.min.css">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <nav class="navbar navbar-expand-lg navbar-climate sticky-top">
+    <div class="container">
+      <a class="brand-badge" href="index.html">
+        <div class="brand-icon"><i class="fa-solid fa-earth-asia"></i></div>
+        <div>
+          <div class="brand-title">ClimateWatch</div>
+          <div class="brand-subtitle">Kashmir & India Guide</div>
+        </div>
+      </a>
+      <button class="navbar-toggler border-0 shadow-none" type="button" data-bs-toggle="collapse" data-bs-target="#navbarMain">
+        <i class="fa-solid fa-bars text-dark fs-4"></i>
+      </button>
+      <div class="collapse navbar-collapse" id="navbarMain">
+        <ul class="navbar-nav ms-auto mb-2 mb-lg-0 align-items-lg-center">
+          <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
+          <li class="nav-item"><a class="nav-link" href="monitoring.html">Monitoring</a></li>
+          <li class="nav-item"><a class="nav-link" href="predictor.html">Weather Predictor</a></li>
+          <li class="nav-item"><a class="nav-link" href="districts-soil.html">Districts &amp; Soil</a></li>
+          <li class="nav-item"><a class="nav-link" href="kashmir-impacts.html">Kashmir</a></li>
+          <li class="nav-item"><a class="nav-link active" href="india-impacts.html">India</a></li>
+          <li class="nav-item"><a class="nav-link" href="calculator.html">Calculator</a></li>
+          <li class="nav-item"><a class="nav-link" href="solutions.html">Awareness</a></li>
+          <li class="nav-item"><a class="nav-link" href="about.html">About</a></li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <header class="nf-hero nf-hero-sm">
+    <img src="images/crop-almond.jpg" alt="Indian Himalaya orchards" class="nf-hero-bg">
+    <div class="nf-hero-scrim"></div>
+    <div class="nf-hero-content">
+      <div class="container">
+        <h1 class="mb-2">Climate Change Across India</h1>
+        <p class="lead mb-0">
+          Different parts of India face different climate problems &mdash; from melting Himalayan snow to coastal cyclones and summer heatwaves.
+        </p>
+      </div>
+    </div>
+  </header>
+
+  <main class="container mb-5">
+    <div class="clean-card p-4 mb-5 bg-white">
+      <div class="row align-items-center mb-3">
+        <div class="col-md-6">
+          <h4 class="fw-bold mb-1">Check Any Region of India</h4>
+          <p class="text-muted small mb-0">Select a region to see its main climate problems.</p>
+        </div>
+        <div class="col-md-6 mt-3 mt-md-0">
+          <select id="india-region-select" class="form-select">
+            <option value="himalayas" selected>Himalayas & North India (Kashmir, Himachal, Delhi)</option>
+            <option value="coastal">Coastal India (Mumbai, Chennai, Kolkata, Odisha)</option>
+            <option value="central_west">Central & West India (Rajasthan, Maharashtra)</option>
+            <option value="northeast">East & Northeast India (Assam, Bihar)</option>
+          </select>
+        </div>
+      </div>
+
+      <div id="india-region-display"></div>
+    </div>
+
+    <div class="clean-card p-4 bg-white">
+      <h4 class="fw-bold mb-1">Good News: India's Clean Energy Growth</h4>
+      <p class="text-muted small mb-3">Offline SVG bar chart showing India's Solar & Wind power growth (GW).</p>
+      <div id="india-svg-chart" class="p-2 bg-light rounded-3 border"></div>
+    </div>
+  </main>
+
+  <footer class="footer-climate">
+    <div class="container text-center">
+      <p class="small text-white-50 mb-0">ClimateWatch &mdash; Kashmir & India Climate Change Project</p>
+    </div>
+  </footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="js/data.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>

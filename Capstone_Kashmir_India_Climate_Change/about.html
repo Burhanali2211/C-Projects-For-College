@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>About & Viva Guide | ClimateWatch</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.2/css/all.min.css">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <nav class="navbar navbar-expand-lg navbar-climate sticky-top">
+    <div class="container">
+      <a class="brand-badge" href="index.html">
+        <div class="brand-icon"><i class="fa-solid fa-earth-asia"></i></div>
+        <div>
+          <div class="brand-title">ClimateWatch</div>
+          <div class="brand-subtitle">Kashmir & India Guide</div>
+        </div>
+      </a>
+      <button class="navbar-toggler border-0 shadow-none" type="button" data-bs-toggle="collapse" data-bs-target="#navbarMain">
+        <i class="fa-solid fa-bars text-dark fs-4"></i>
+      </button>
+      <div class="collapse navbar-collapse" id="navbarMain">
+        <ul class="navbar-nav ms-auto mb-2 mb-lg-0 align-items-lg-center">
+          <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
+          <li class="nav-item"><a class="nav-link" href="monitoring.html">Monitoring</a></li>
+          <li class="nav-item"><a class="nav-link" href="predictor.html">Weather Predictor</a></li>
+          <li class="nav-item"><a class="nav-link" href="districts-soil.html">Districts &amp; Soil</a></li>
+          <li class="nav-item"><a class="nav-link" href="kashmir-impacts.html">Kashmir</a></li>
+          <li class="nav-item"><a class="nav-link" href="india-impacts.html">India</a></li>
+          <li class="nav-item"><a class="nav-link" href="calculator.html">Calculator</a></li>
+          <li class="nav-item"><a class="nav-link" href="solutions.html">Awareness</a></li>
+          <li class="nav-item"><a class="nav-link active" href="about.html">About</a></li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <header class="nf-hero nf-hero-sm">
+    <img src="images/hero-kashmir-farm.jpg" alt="Kashmir Valley" class="nf-hero-bg">
+    <div class="nf-hero-scrim"></div>
+    <div class="nf-hero-content">
+      <div class="container">
+        <h1 class="mb-2">About This Project &amp; Viva Notes</h1>
+        <p class="lead mb-0">
+          Easy 1-minute presentation script and viva answers for your Climate Change subject project.
+        </p>
+      </div>
+    </div>
+  </header>
+
+  <main class="container mb-5">
+    <div class="clean-card p-4 mb-4 bg-white">
+      <h4 class="fw-bold mb-2">How to Explain This Project to Your Teacher (In 1 Minute)</h4>
+      <p class="small text-secondary mb-0">
+        "Ma'am / Sir, my project is called <strong>ClimateWatch</strong>. It focuses on <strong>Kashmir and India</strong> in simple language. First, it has a <strong>100% Offline Kashmir Weather Predictor</strong> that uses past Kashmir weather records, height above sea level, and sky signs to predict temperature, rain/snow chance, and a 7-day SVG forecast chart without needing internet. Second, it shows Kashmir Before-vs-Now impacts with photos and a warming chart. Third, it has an India regional explorer with a clean energy chart. Fourth, a live Carbon Footprint Calculator and practical local solutions."
+      </p>
+    </div>
+
+    <div class="clean-card overflow-hidden mb-4 bg-white">
+      <div class="p-3 border-bottom">
+        <h5 class="fw-bold mb-0">Easy Viva Questions & Answers</h5>
+      </div>
+      <div class="table-responsive">
+        <table class="table table-hover mb-0 custom-table">
+          <thead>
+            <tr>
+              <th style="width: 35%;">Question Teacher Might Ask</th>
+              <th>Simple Answer</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td class="fw-bold">1. How does your Offline Weather Predictor work without internet?</td>
+              <td>It stores Kashmir's 12-month historical weather averages in <code>js/data.js</code>, adjusts temperature and rain/snow chance for the selected height/zone (like Srinagar vs. Gulmarg) and sky clue, and draws an offline SVG 7-day chart.</td>
+            </tr>
+            <tr>
+              <td class="fw-bold">2. How does climate change hurt Kashmir's apples?</td>
+              <td>Warmer winters make apple trees bloom early in March, and sudden spring frost or hailstorms then damage the flowers.</td>
+            </tr>
+            <tr>
+              <td class="fw-bold">3. Why is less snow in Chilla-i-Kalan a problem?</td>
+              <td>Mountain snow acts like a water bank. Less snow in winter means dry springs and low river water in summer.</td>
+            </tr>
+            <tr>
+              <td class="fw-bold">4. How does your Carbon Calculator work?</td>
+              <td>It multiplies monthly electricity, daily travel km, and gas cylinder use to estimate monthly and yearly CO2 in kg, then divides by 21 kg to show how many trees are needed to absorb it.</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+  </main>
+
+  <footer class="footer-climate">
+    <div class="container text-center">
+      <p class="small text-white-50 mb-0">ClimateWatch &mdash; Kashmir & India Climate Change Project</p>
+    </div>
+  </footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="js/data.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>

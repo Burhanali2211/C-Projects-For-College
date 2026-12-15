@@ -1,0 +1,316 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Kashmir Climate & Environment Monitor | ClimateWatch</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.2/css/all.min.css">
+  <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <nav class="navbar navbar-expand-lg navbar-climate sticky-top">
+    <div class="container">
+      <a class="brand-badge" href="index.html">
+        <div class="brand-icon"><i class="fa-solid fa-earth-asia"></i></div>
+        <div>
+          <div class="brand-title">ClimateWatch</div>
+          <div class="brand-subtitle">Kashmir &amp; India Guide</div>
+        </div>
+      </a>
+      <button class="navbar-toggler border-0 shadow-none" type="button" data-bs-toggle="collapse" data-bs-target="#navbarMain">
+        <i class="fa-solid fa-bars text-dark fs-4"></i>
+      </button>
+      <div class="collapse navbar-collapse" id="navbarMain">
+        <ul class="navbar-nav ms-auto mb-2 mb-lg-0 align-items-lg-center">
+          <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
+          <li class="nav-item"><a class="nav-link active" href="monitoring.html">Monitoring</a></li>
+          <li class="nav-item"><a class="nav-link" href="predictor.html">Weather Predictor</a></li>
+          <li class="nav-item"><a class="nav-link" href="districts-soil.html">Districts &amp; Soil</a></li>
+          <li class="nav-item"><a class="nav-link" href="kashmir-impacts.html">Kashmir</a></li>
+          <li class="nav-item"><a class="nav-link" href="india-impacts.html">India</a></li>
+          <li class="nav-item"><a class="nav-link" href="calculator.html">Calculator</a></li>
+          <li class="nav-item"><a class="nav-link" href="solutions.html">Awareness</a></li>
+          <li class="nav-item"><a class="nav-link" href="about.html">About</a></li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <header class="nf-hero nf-hero-sm">
+    <img src="images/crop-paddy.jpg" alt="Kashmir Valley water and fields" class="nf-hero-bg">
+    <div class="nf-hero-scrim"></div>
+    <div class="nf-hero-content">
+      <div class="container">
+        <span class="badge bg-white text-dark border px-3 py-1 rounded-pill mb-2 shadow-sm">Kashmir Climate Monitor</span>
+        <h1 class="mb-2">Weather, Glaciers, Floods &amp; Forests</h1>
+        <p class="lead mb-0">
+          Live NASA satellite weather, Kolahoi Glacier retreat, Jhelum flood-risk map, forest cover, and downloadable climate reports.
+        </p>
+      </div>
+    </div>
+  </header>
+
+  <main class="container mb-5" id="monitoring-hub">
+
+    <!-- Easy Navigation Tabs -->
+    <ul class="nav nav-pills monitor-tabs gap-2 mb-4 bg-white p-2 rounded-4 border shadow-sm" role="tablist">
+      <li class="nav-item" role="presentation">
+        <button class="nav-link active" data-bs-toggle="pill" data-bs-target="#tab-climate" type="button">
+          <i class="fa-solid fa-satellite me-1"></i> Live Weather
+        </button>
+      </li>
+      <li class="nav-item" role="presentation">
+        <button class="nav-link" data-bs-toggle="pill" data-bs-target="#tab-glacier" type="button">
+          <i class="fa-solid fa-mountain me-1"></i> Glaciers &amp; Snow
+        </button>
+      </li>
+      <li class="nav-item" role="presentation">
+        <button class="nav-link" data-bs-toggle="pill" data-bs-target="#tab-flood" type="button">
+          <i class="fa-solid fa-water me-1"></i> Flood Risk Map
+        </button>
+      </li>
+      <li class="nav-item" role="presentation">
+        <button class="nav-link" data-bs-toggle="pill" data-bs-target="#tab-forest" type="button">
+          <i class="fa-solid fa-tree me-1"></i> Forest Cover
+        </button>
+      </li>
+      <li class="nav-item" role="presentation">
+        <button class="nav-link" data-bs-toggle="pill" data-bs-target="#tab-analytics" type="button">
+          <i class="fa-solid fa-chart-column me-1"></i> Charts &amp; Download
+        </button>
+      </li>
+    </ul>
+
+    <div class="tab-content">
+
+      <!-- TAB 1: Live Weather -->
+      <div class="tab-pane fade show active" id="tab-climate">
+        <div class="clean-card p-4 bg-white mb-4">
+          <div class="d-flex flex-column flex-md-row justify-content-between align-items-md-center gap-3 mb-3 pb-3 border-bottom">
+            <div>
+              <h4 class="fw-bold mb-1">Kashmir Live Satellite Weather</h4>
+              <p class="text-muted small mb-0">Gets recent temperature, humidity, and rain/snow data from NASA POWER for Kashmir towns.</p>
+            </div>
+            <div class="d-flex gap-2 align-items-center">
+              <select id="monitor-station-select" class="form-select form-select-sm" style="min-width: 230px;">
+                <option value="srinagar" selected>Srinagar (Main Valley)</option>
+                <option value="gulmarg">Gulmarg (High Mountains)</option>
+                <option value="pahalgam">Pahalgam (Near Kolahoi Glacier)</option>
+                <option value="anantnag">Anantnag (South Kashmir)</option>
+                <option value="kupwara">Kupwara (North Forest Area)</option>
+              </select>
+              <button id="monitor-refresh-btn" class="btn btn-sm btn-outline-dark text-nowrap">
+                <i class="fa-solid fa-rotate me-1"></i> Refresh
+              </button>
+            </div>
+          </div>
+
+          <div id="live-climate-status" class="mb-3"></div>
+          <div id="live-climate-metrics" class="row g-3 mb-4"></div>
+
+          <div class="p-3 bg-light rounded-3 border">
+            <canvas id="nasaClimateChart" style="max-height: 290px;"></canvas>
+          </div>
+        </div>
+      </div>
+
+      <!-- TAB 2: Glaciers & Snow -->
+      <div class="tab-pane fade" id="tab-glacier">
+        <div class="clean-card p-4 bg-white mb-4">
+          <div class="d-flex flex-wrap justify-content-between align-items-center gap-2 mb-3">
+            <div>
+              <span class="data-badge-hist me-2">Past Records Comparison</span>
+              <h4 class="fw-bold mb-0 mt-1">Kashmir Glacier Shrinking (Kolahoi &amp; Thajiwas)</h4>
+            </div>
+            <span class="badge bg-primary fs-6">Year: <span id="glacier-slider-year">2024</span></span>
+          </div>
+
+          <p class="small text-secondary mb-3">
+            Move the slider to see how Kashmir's biggest glacier (Kolahoi) has shrunk from 1985 to 2024.
+          </p>
+
+          <input type="range" id="glacier-year-slider" class="form-range mb-3" min="1985" max="2024" step="15" value="2024">
+          <div class="d-flex justify-content-between small text-muted mb-3">
+            <span>1985</span><span>2000</span><span>2015</span><span>2024</span>
+          </div>
+
+          <div class="glacier-compare-box p-3 mb-3">
+            <svg viewBox="0 0 640 200" class="w-100" style="max-height: 220px;">
+              <polygon points="0,200 120,60 250,150 380,40 520,140 640,70 640,200" fill="#334155"/>
+              <polygon points="0,200 180,100 320,165 480,90 640,150 640,200" fill="#1e293b"/>
+              <path d="M290,155 Q330,175 360,200 L395,200 Q355,170 315,155 Z" fill="#38bdf8" opacity="0.7"/>
+              <g id="glacier-ice-layer">
+                <polygon points="105,72 155,95 250,148 310,158 370,125 380,45 430,85 330,130 210,120" fill="#e0f2fe"/>
+                <polygon points="120,62 170,105 245,142 305,150 350,110 380,42 340,95 220,110" fill="#ffffff" opacity="0.9"/>
+              </g>
+              <text x="16" y="24" fill="#cbd5e1" font-size="12" font-weight="600">Kolahoi Glacier Ice Size (1985 to 2024)</text>
+            </svg>
+          </div>
+          <div class="alert alert-info small mb-4" id="glacier-area-stat"></div>
+
+          <div class="row g-4">
+            <div class="col-lg-7">
+              <div class="p-3 bg-light rounded-3 border h-100">
+                <canvas id="glacierSnowChart" style="max-height: 250px;"></canvas>
+              </div>
+            </div>
+            <div class="col-lg-5">
+              <div class="p-3 bg-light rounded-3 border h-100">
+                <h6 class="fw-bold text-dark mb-2">Why Melting Glaciers Hurt Kashmir</h6>
+                <ul class="small text-secondary ps-3 mb-0">
+                  <li class="mb-2"><strong>Less Summer Water:</strong> Glaciers feed the Jhelum, Lidder, and Sindh rivers during dry summer months.</li>
+                  <li class="mb-2"><strong>Mountain Lake Floods:</strong> Fast melting fills high mountain lakes that can overflow during heavy rain.</li>
+                  <li><strong>Farming Trouble:</strong> Less snowmelt makes watering rice fields and apple orchards harder.</li>
+                </ul>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- TAB 3: Flood Risk Map -->
+      <div class="tab-pane fade" id="tab-flood">
+        <div class="clean-card p-4 bg-white mb-4">
+          <div class="d-flex flex-wrap justify-content-between align-items-center gap-2 mb-3">
+            <div>
+              <span class="data-badge-sim me-2">Interactive Map + Danger Marks</span>
+              <h4 class="fw-bold mb-0 mt-1">Kashmir Jhelum River Flood Risk Map</h4>
+            </div>
+          </div>
+          <p class="small text-secondary mb-3">
+            Click any red or orange pin on the map to see flood-prone areas along the Jhelum River and Wular Lake.
+          </p>
+
+          <div id="kashmir-flood-map" class="mb-4"></div>
+
+          <div class="row g-4">
+            <div class="col-lg-7">
+              <h6 class="fw-bold mb-2">River Water Danger Marks <span class="data-badge-sim ms-1">Demo Reading</span></h6>
+              <div class="table-responsive border rounded-3">
+                <table class="table table-hover mb-0 custom-table">
+                  <thead>
+                    <tr>
+                      <th>Place / Station</th>
+                      <th>Risk</th>
+                      <th>Alert Mark</th>
+                      <th>Danger Mark</th>
+                      <th>Demo Level</th>
+                    </tr>
+                  </thead>
+                  <tbody id="flood-threshold-tbody"></tbody>
+                </table>
+              </div>
+            </div>
+            <div class="col-lg-5">
+              <h6 class="fw-bold mb-2">Past Big Floods in Kashmir</h6>
+              <div id="historical-floods-list"></div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- TAB 4: Forest Cover -->
+      <div class="tab-pane fade" id="tab-forest">
+        <div class="clean-card p-4 bg-white mb-4">
+          <div class="mb-3">
+            <span class="data-badge-hist me-2">Past Forest Records</span>
+            <h4 class="fw-bold mb-1 mt-1">Kashmir Forest Cover &amp; Wildlife Areas</h4>
+            <p class="small text-secondary mb-0">Tree cover comparison (2000 vs. 2024) across major Kashmir forest areas.</p>
+          </div>
+
+          <div class="p-3 bg-light rounded-3 border mb-4">
+            <canvas id="forestCoverChart" style="max-height: 260px;"></canvas>
+          </div>
+
+          <h6 class="fw-bold mb-3">Important Forest &amp; Wildlife Areas</h6>
+          <div class="row" id="forest-divisions-list"></div>
+        </div>
+      </div>
+
+      <!-- TAB 5: Charts & Download -->
+      <div class="tab-pane fade" id="tab-analytics">
+        <div class="clean-card p-4 bg-white mb-4">
+          <div class="d-flex flex-wrap justify-content-between align-items-center gap-3 mb-3 pb-3 border-bottom">
+            <div>
+              <h4 class="fw-bold mb-1">Kashmir Weather Change Charts (1980s vs. 2020s)</h4>
+              <p class="small text-muted mb-0">Compare old vs. recent monthly temperatures and download the data files.</p>
+            </div>
+            <div class="d-flex gap-2">
+              <button id="download-csv-report" class="btn btn-sm btn-climate-primary">
+                <i class="fa-solid fa-file-csv me-1"></i> Download CSV
+              </button>
+              <button id="download-json-report" class="btn btn-sm btn-climate-secondary">
+                <i class="fa-solid fa-file-code me-1"></i> Download JSON
+              </button>
+            </div>
+          </div>
+
+          <div class="p-3 bg-light rounded-3 border mb-4">
+            <canvas id="analyticsSeasonalChart" style="max-height: 290px;"></canvas>
+          </div>
+
+          <div class="row g-3">
+            <div class="col-md-4">
+              <div class="p-3 bg-light rounded-3 border">
+                <div class="small text-muted">Fastest Warming Time</div>
+                <div class="fw-bold text-danger fs-5">Late Winter / Spring</div>
+                <div class="small text-secondary">Feb &amp; March are +1.4°C to +1.5°C warmer</div>
+              </div>
+            </div>
+            <div class="col-md-4">
+              <div class="p-3 bg-light rounded-3 border">
+                <div class="small text-muted">Rain Pattern Change</div>
+                <div class="fw-bold text-primary fs-5">More Sudden Heavy Rain</div>
+                <div class="small text-secondary">Less gentle rain, more flash floods</div>
+              </div>
+            </div>
+            <div class="col-md-4">
+              <div class="p-3 bg-light rounded-3 border">
+                <div class="small text-muted">Glacier Loss (1985–2024)</div>
+                <div class="fw-bold text-dark fs-5">About 24% Smaller</div>
+                <div class="small text-secondary">Kolahoi Glacier area</div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+    </div>
+
+    <!-- Trusted Data Sources Panel -->
+    <div class="clean-card p-4 bg-white mt-4">
+      <h5 class="fw-bold mb-2"><i class="fa-solid fa-database text-success me-2"></i>Data Sources Used</h5>
+      <p class="small text-secondary mb-3">
+        Live weather on the first tab comes from <strong>NASA POWER</strong>. Past records, glacier visuals, and demo river levels are clearly marked so you always know what is live and what is a reference.
+      </p>
+      <div class="d-flex flex-wrap gap-2 small">
+        <a href="https://power.larc.nasa.gov/" target="_blank" rel="noopener" class="btn btn-sm btn-outline-secondary">NASA POWER API</a>
+        <a href="https://earthengine.google.com/" target="_blank" rel="noopener" class="btn btn-sm btn-outline-secondary">Google Earth Engine</a>
+        <a href="https://dataspace.copernicus.eu/" target="_blank" rel="noopener" class="btn btn-sm btn-outline-secondary">Copernicus Data Space</a>
+        <a href="https://vedas.sac.gov.in/" target="_blank" rel="noopener" class="btn btn-sm btn-outline-secondary">ISRO VEDAS</a>
+        <a href="https://mausam.imd.gov.in/" target="_blank" rel="noopener" class="btn btn-sm btn-outline-secondary">India Meteorological Dept (IMD)</a>
+      </div>
+    </div>
+
+  </main>
+
+  <footer class="footer-climate">
+    <div class="container text-center">
+      <p class="small text-white-50 mb-0">ClimateWatch &mdash; Kashmir Climate &amp; Environment Monitor</p>
+    </div>
+  </footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.1/dist/chart.umd.min.js"></script>
+  <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+  <script src="js/data.js"></script>
+  <script src="js/main.js"></script>
+  <script src="js/monitoring.js"></script>
+</body>
+</html>

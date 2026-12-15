@@ -1,0 +1,155 @@
+{
+  "region": "Kashmir Valley, Jammu & Kashmir",
+  "developer": "Burhan Ali",
+  "locations": {
+    "Srinagar": {
+      "latitude": 34.0837,
+      "longitude": 74.7973,
+      "altitude_meters": 1585,
+      "winter_avg_temp": 1.5,
+      "summer_avg_temp": 24.5,
+      "annual_snowfall_cm": 35,
+      "terrain": "Central Valley / Dal Lake Basin"
+    },
+    "Gulmarg": {
+      "latitude": 34.0484,
+      "longitude": 74.3805,
+      "altitude_meters": 2650,
+      "winter_avg_temp": -4.5,
+      "summer_avg_temp": 16.0,
+      "annual_snowfall_cm": 180,
+      "terrain": "High Altitude Meadow / Ski Slopes"
+    },
+    "Pahalgam": {
+      "latitude": 34.0160,
+      "longitude": 75.3150,
+      "altitude_meters": 2130,
+      "winter_avg_temp": -2.0,
+      "summer_avg_temp": 18.5,
+      "annual_snowfall_cm": 95,
+      "terrain": "Lidder River Valley / Alpine Foothills"
+    },
+    "Sonamarg": {
+      "latitude": 34.3100,
+      "longitude": 75.2900,
+      "altitude_meters": 2740,
+      "winter_avg_temp": -6.0,
+      "summer_avg_temp": 14.5,
+      "annual_snowfall_cm": 220,
+      "terrain": "Zojila Pass Gateway / Glacier Valley"
+    },
+    "Pulwama": {
+      "latitude": 33.8716,
+      "longitude": 74.8946,
+      "altitude_meters": 1630,
+      "winter_avg_temp": 1.0,
+      "summer_avg_temp": 24.0,
+      "annual_snowfall_cm": 45,
+      "terrain": "Pampore Saffron Karewa & Apple Belt"
+    },
+    "Shopian": {
+      "latitude": 33.7192,
+      "longitude": 74.8358,
+      "altitude_meters": 2057,
+      "winter_avg_temp": -1.5,
+      "summer_avg_temp": 20.0,
+      "annual_snowfall_cm": 90,
+      "terrain": "Mughal Road Foothills / Apple Bowl"
+    },
+    "Anantnag": {
+      "latitude": 33.7311,
+      "longitude": 75.1522,
+      "altitude_meters": 1600,
+      "winter_avg_temp": 1.0,
+      "summer_avg_temp": 23.5,
+      "annual_snowfall_cm": 50,
+      "terrain": "Southern Rice & Apple Belt"
+    },
+    "Kulgam": {
+      "latitude": 33.6435,
+      "longitude": 75.0169,
+      "altitude_meters": 1739,
+      "winter_avg_temp": 0.5,
+      "summer_avg_temp": 22.5,
+      "annual_snowfall_cm": 65,
+      "terrain": "Vishaw Stream & Rice Plains"
+    },
+    "Budgam": {
+      "latitude": 34.0200,
+      "longitude": 74.7200,
+      "altitude_meters": 1610,
+      "winter_avg_temp": 1.2,
+      "summer_avg_temp": 24.0,
+      "annual_snowfall_cm": 42,
+      "terrain": "Karewa Almond & Vegetable Belt"
+    },
+    "Baramulla": {
+      "latitude": 34.2000,
+      "longitude": 74.3500,
+      "altitude_meters": 1590,
+      "winter_avg_temp": 2.0,
+      "summer_avg_temp": 24.0,
+      "annual_snowfall_cm": 40,
+      "terrain": "Sopore Fruit Hub / Jhelum Gorge"
+    },
+    "Kupwara": {
+      "latitude": 34.5262,
+      "longitude": 74.2546,
+      "altitude_meters": 1600,
+      "winter_avg_temp": 0.5,
+      "summer_avg_temp": 23.0,
+      "annual_snowfall_cm": 60,
+      "terrain": "Northern Border Valley / Lolab Forest"
+    },
+    "Ganderbal": {
+      "latitude": 34.2268,
+      "longitude": 74.7782,
+      "altitude_meters": 1619,
+      "winter_avg_temp": 1.0,
+      "summer_avg_temp": 23.0,
+      "annual_snowfall_cm": 50,
+      "terrain": "Sindh Valley / Cherry & Grape Belt"
+    },
+    "Bandipora": {
+      "latitude": 34.4167,
+      "longitude": 74.6500,
+      "altitude_meters": 1580,
+      "winter_avg_temp": 1.5,
+      "summer_avg_temp": 24.0,
+      "annual_snowfall_cm": 45,
+      "terrain": "Wular Lake Basin & Wetland"
+    }
+  },
+  "kashmir_traditional_seasons": {
+    "Chillai_Kalan": {
+      "period": "Dec 21 - Jan 31 (40 Days)",
+      "character": "Harsh winter cold, heavy snowfall, frozen taps and lakes",
+      "avg_min_temp": -5.0
+    },
+    "Chillai_Khurd": {
+      "period": "Feb 01 - Feb 19 (20 Days)",
+      "character": "Moderate cold, mixed rain and wet snow",
+      "avg_min_temp": -1.5
+    },
+    "Chillai_Bachha": {
+      "period": "Feb 20 - Mar 02 (10 Days)",
+      "character": "Mild cold, end of winter, early spring showers",
+      "avg_min_temp": 2.0
+    },
+    "Sont_Spring": {
+      "period": "Mar - May",
+      "character": "Blooming almonds & apples, pleasant days, spring showers",
+      "avg_min_temp": 8.0
+    },
+    "Grishim_Retkol_Summer": {
+      "period": "Jun - Aug",
+      "character": "Warm sunny days, rice transplanting, occasional rain",
+      "avg_min_temp": 16.0
+    },
+    "Harud_Autumn": {
+      "period": "Sep - Nov",
+      "character": "Golden Chinar leaves, apple picking, Pampore saffron bloom",
+      "avg_min_temp": 5.0
+    }
+  }
+}
